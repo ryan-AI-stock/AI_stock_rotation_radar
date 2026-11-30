@@ -1,6 +1,6 @@
 {
   "model": "R1",
-  "as_of_date": "2026-11-27",
+  "as_of_date": "2026-11-30",
   "horizon_semantics": "exact Nth later Taiwan trading observation, close-to-close, research only",
   "rows": [
     {
@@ -4898,10 +4898,10 @@
       "ticker": "2330",
       "horizon_td": 20,
       "signal_close": 2385.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 2280.0,
+      "forward_return": -0.04402515723270439,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -4938,10 +4938,10 @@
       "ticker": "2327",
       "horizon_td": 20,
       "signal_close": 507.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 373.0,
+      "forward_return": -0.26429980276134124,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -4978,10 +4978,10 @@
       "ticker": "2344",
       "horizon_td": 20,
       "signal_close": 154.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 114.0,
+      "forward_return": -0.2621359223300971,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5018,10 +5018,10 @@
       "ticker": "2376",
       "horizon_td": 20,
       "signal_close": 349.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 270.5,
+      "forward_return": -0.22492836676217765,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5058,10 +5058,10 @@
       "ticker": "2454",
       "horizon_td": 20,
       "signal_close": 4010.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3995.0,
+      "forward_return": -0.0037406483790524137,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5098,10 +5098,10 @@
       "ticker": "3037",
       "horizon_td": 20,
       "signal_close": 1085.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 710.0,
+      "forward_return": -0.34562211981566815,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5138,10 +5138,10 @@
       "ticker": "6488",
       "horizon_td": 20,
       "signal_close": 826.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 562.0,
+      "forward_return": -0.3196125907990315,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5178,10 +5178,10 @@
       "ticker": "3661",
       "horizon_td": 20,
       "signal_close": 3495.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3950.0,
+      "forward_return": 0.1301859799713876,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5218,10 +5218,10 @@
       "ticker": "3443",
       "horizon_td": 20,
       "signal_close": 7585.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 5595.0,
+      "forward_return": -0.2623599208965063,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5258,10 +5258,10 @@
       "ticker": "3035",
       "horizon_td": 20,
       "signal_close": 192.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 174.5,
+      "forward_return": -0.09114583333333337,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5298,10 +5298,10 @@
       "ticker": "2449",
       "horizon_td": 20,
       "signal_close": 262.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 194.5,
+      "forward_return": -0.2590476190476191,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5338,10 +5338,10 @@
       "ticker": "6223",
       "horizon_td": 20,
       "signal_close": 4890.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 4320.0,
+      "forward_return": -0.1165644171779141,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5378,10 +5378,10 @@
       "ticker": "6187",
       "horizon_td": 20,
       "signal_close": 1260.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 762.0,
+      "forward_return": -0.3952380952380953,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5418,10 +5418,10 @@
       "ticker": "3583",
       "horizon_td": 20,
       "signal_close": 594.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 432.0,
+      "forward_return": -0.2727272727272727,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5458,10 +5458,10 @@
       "ticker": "2408",
       "horizon_td": 20,
       "signal_close": 414.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 338.5,
+      "forward_return": -0.18236714975845414,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5498,10 +5498,10 @@
       "ticker": "3081",
       "horizon_td": 20,
       "signal_close": 2375.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1530.0,
+      "forward_return": -0.35578947368421054,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5538,10 +5538,10 @@
       "ticker": "2303",
       "horizon_td": 20,
       "signal_close": 125.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 91.6,
+      "forward_return": -0.27011952191235067,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5578,10 +5578,10 @@
       "ticker": "3008",
       "horizon_td": 20,
       "signal_close": 6175.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 4590.0,
+      "forward_return": -0.2566801619433199,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5618,10 +5618,10 @@
       "ticker": "3406",
       "horizon_td": 20,
       "signal_close": 1160.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 778.0,
+      "forward_return": -0.32931034482758625,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5658,10 +5658,10 @@
       "ticker": "2337",
       "horizon_td": 20,
       "signal_close": 99.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 70.1,
+      "forward_return": -0.2954773869346734,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5698,10 +5698,10 @@
       "ticker": "8299",
       "horizon_td": 20,
       "signal_close": 1880.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1735.0,
+      "forward_return": -0.0771276595744681,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5738,10 +5738,10 @@
       "ticker": "3260",
       "horizon_td": 20,
       "signal_close": 328.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 282.0,
+      "forward_return": -0.1402439024390244,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5778,10 +5778,10 @@
       "ticker": "2383",
       "horizon_td": 20,
       "signal_close": 5070.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3965.0,
+      "forward_return": -0.21794871794871795,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5818,10 +5818,10 @@
       "ticker": "6274",
       "horizon_td": 20,
       "signal_close": 1420.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 800.0,
+      "forward_return": -0.43661971830985913,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5858,10 +5858,10 @@
       "ticker": "3189",
       "horizon_td": 20,
       "signal_close": 986.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 579.0,
+      "forward_return": -0.4127789046653144,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5898,10 +5898,10 @@
       "ticker": "2368",
       "horizon_td": 20,
       "signal_close": 1115.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1020.0,
+      "forward_return": -0.08520179372197312,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5938,10 +5938,10 @@
       "ticker": "2345",
       "horizon_td": 20,
       "signal_close": 1775.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1620.0,
+      "forward_return": -0.08732394366197183,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -5978,10 +5978,10 @@
       "ticker": "3363",
       "horizon_td": 20,
       "signal_close": 506.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 286.5,
+      "forward_return": -0.4337944664031621,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6018,10 +6018,10 @@
       "ticker": "4979",
       "horizon_td": 20,
       "signal_close": 450.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 296.0,
+      "forward_return": -0.3422222222222222,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6058,10 +6058,10 @@
       "ticker": "6442",
       "horizon_td": 20,
       "signal_close": 1410.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1040.0,
+      "forward_return": -0.26241134751773054,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6098,10 +6098,10 @@
       "ticker": "3163",
       "horizon_td": 20,
       "signal_close": 552.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 391.0,
+      "forward_return": -0.29166666666666663,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6138,10 +6138,10 @@
       "ticker": "2301",
       "horizon_td": 20,
       "signal_close": 255.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 210.5,
+      "forward_return": -0.1761252446183953,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6178,10 +6178,10 @@
       "ticker": "6282",
       "horizon_td": 20,
       "signal_close": 41.7,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 31.5,
+      "forward_return": -0.24460431654676262,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6218,10 +6218,10 @@
       "ticker": "6412",
       "horizon_td": 20,
       "signal_close": 72.3,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 50.4,
+      "forward_return": -0.30290456431535273,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6258,10 +6258,10 @@
       "ticker": "6781",
       "horizon_td": 20,
       "signal_close": 894.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 691.0,
+      "forward_return": -0.22706935123042504,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6298,10 +6298,10 @@
       "ticker": "2492",
       "horizon_td": 20,
       "signal_close": 368.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 229.0,
+      "forward_return": -0.3777173913043478,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6338,10 +6338,10 @@
       "ticker": "3357",
       "horizon_td": 20,
       "signal_close": 193.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 163.0,
+      "forward_return": -0.15544041450777202,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6378,10 +6378,10 @@
       "ticker": "3653",
       "horizon_td": 20,
       "signal_close": 6070.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 5210.0,
+      "forward_return": -0.14168039538714994,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6418,10 +6418,10 @@
       "ticker": "3017",
       "horizon_td": 20,
       "signal_close": 3145.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3020.0,
+      "forward_return": -0.03974562798092207,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6458,10 +6458,10 @@
       "ticker": "3324",
       "horizon_td": 20,
       "signal_close": 1360.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 872.0,
+      "forward_return": -0.35882352941176465,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6498,10 +6498,10 @@
       "ticker": "6230",
       "horizon_td": 20,
       "signal_close": 108.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 84.1,
+      "forward_return": -0.22129629629629632,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6538,10 +6538,10 @@
       "ticker": "3338",
       "horizon_td": 20,
       "signal_close": 64.4,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 43.55,
+      "forward_return": -0.32375776397515543,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6578,10 +6578,10 @@
       "ticker": "2382",
       "horizon_td": 20,
       "signal_close": 322.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 277.5,
+      "forward_return": -0.13819875776397517,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6618,10 +6618,10 @@
       "ticker": "3231",
       "horizon_td": 20,
       "signal_close": 190.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 167.0,
+      "forward_return": -0.12105263157894741,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6658,10 +6658,10 @@
       "ticker": "6669",
       "horizon_td": 20,
       "signal_close": 1840.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1735.0,
+      "forward_return": -0.057065217391304324,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6698,10 +6698,10 @@
       "ticker": "2317",
       "horizon_td": 20,
       "signal_close": 245.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 227.5,
+      "forward_return": -0.0714285714285714,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6738,10 +6738,10 @@
       "ticker": "2356",
       "horizon_td": 20,
       "signal_close": 60.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 42.4,
+      "forward_return": -0.29917355371900833,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6778,10 +6778,10 @@
       "ticker": "3711",
       "horizon_td": 20,
       "signal_close": 654.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 563.0,
+      "forward_return": -0.13914373088685017,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6818,10 +6818,10 @@
       "ticker": "2308",
       "horizon_td": 20,
       "signal_close": 1560.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1165.0,
+      "forward_return": -0.2532051282051282,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6858,10 +6858,10 @@
       "ticker": "2379",
       "horizon_td": 20,
       "signal_close": 772.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 736.0,
+      "forward_return": -0.04663212435233166,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6898,10 +6898,10 @@
       "ticker": "3532",
       "horizon_td": 20,
       "signal_close": 406.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 200.5,
+      "forward_return": -0.5061576354679803,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6938,10 +6938,10 @@
       "ticker": "6182",
       "horizon_td": 20,
       "signal_close": 104.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 69.0,
+      "forward_return": -0.3397129186602871,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6978,10 +6978,10 @@
       "ticker": "1560",
       "horizon_td": 20,
       "signal_close": 846.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 720.0,
+      "forward_return": -0.14893617021276595,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -7018,10 +7018,10 @@
       "ticker": "3131",
       "horizon_td": 20,
       "signal_close": 1985.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1605.0,
+      "forward_return": -0.19143576826196473,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -11368,10 +11368,10 @@
       "ticker": "2330",
       "horizon_td": 5,
       "signal_close": 2000.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 2280.0,
+      "forward_return": 0.1399999999999999,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11408,10 +11408,10 @@
       "ticker": "2327",
       "horizon_td": 5,
       "signal_close": 296.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 373.0,
+      "forward_return": 0.2601351351351351,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11448,10 +11448,10 @@
       "ticker": "2344",
       "horizon_td": 5,
       "signal_close": 89.2,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 114.0,
+      "forward_return": 0.2780269058295963,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11488,10 +11488,10 @@
       "ticker": "2376",
       "horizon_td": 5,
       "signal_close": 248.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 270.5,
+      "forward_return": 0.09072580645161299,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11528,10 +11528,10 @@
       "ticker": "2454",
       "horizon_td": 5,
       "signal_close": 3350.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3995.0,
+      "forward_return": 0.19253731343283587,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11568,10 +11568,10 @@
       "ticker": "3037",
       "horizon_td": 5,
       "signal_close": 537.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 710.0,
+      "forward_return": 0.3221601489757915,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11608,10 +11608,10 @@
       "ticker": "6488",
       "horizon_td": 5,
       "signal_close": 441.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 562.0,
+      "forward_return": 0.27293318233295594,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11648,10 +11648,10 @@
       "ticker": "3661",
       "horizon_td": 5,
       "signal_close": 3240.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3950.0,
+      "forward_return": 0.2191358024691359,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11688,10 +11688,10 @@
       "ticker": "3443",
       "horizon_td": 5,
       "signal_close": 5400.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 5595.0,
+      "forward_return": 0.036111111111111205,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11728,10 +11728,10 @@
       "ticker": "3035",
       "horizon_td": 5,
       "signal_close": 156.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 174.5,
+      "forward_return": 0.11858974358974361,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11768,10 +11768,10 @@
       "ticker": "2449",
       "horizon_td": 5,
       "signal_close": 157.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 194.5,
+      "forward_return": 0.23492063492063497,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11808,10 +11808,10 @@
       "ticker": "6223",
       "horizon_td": 5,
       "signal_close": 3560.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 4320.0,
+      "forward_return": 0.2134831460674158,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11848,10 +11848,10 @@
       "ticker": "6187",
       "horizon_td": 5,
       "signal_close": 625.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 762.0,
+      "forward_return": 0.21920000000000006,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11888,10 +11888,10 @@
       "ticker": "3583",
       "horizon_td": 5,
       "signal_close": 355.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 432.0,
+      "forward_return": 0.21518987341772156,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11928,10 +11928,10 @@
       "ticker": "2408",
       "horizon_td": 5,
       "signal_close": 264.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 338.5,
+      "forward_return": 0.27977315689981097,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -11968,10 +11968,10 @@
       "ticker": "3081",
       "horizon_td": 5,
       "signal_close": 1365.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1530.0,
+      "forward_return": 0.1208791208791209,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12008,10 +12008,10 @@
       "ticker": "2303",
       "horizon_td": 5,
       "signal_close": 80.3,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 91.6,
+      "forward_return": 0.1407222914072228,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12048,10 +12048,10 @@
       "ticker": "3008",
       "horizon_td": 5,
       "signal_close": 3670.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 4590.0,
+      "forward_return": 0.25068119891008167,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12088,10 +12088,10 @@
       "ticker": "3406",
       "horizon_td": 5,
       "signal_close": 648.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 778.0,
+      "forward_return": 0.2006172839506173,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12128,10 +12128,10 @@
       "ticker": "2337",
       "horizon_td": 5,
       "signal_close": 58.9,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 70.1,
+      "forward_return": 0.1901528013582343,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12168,10 +12168,10 @@
       "ticker": "8299",
       "horizon_td": 5,
       "signal_close": 1320.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1735.0,
+      "forward_return": 0.31439393939393945,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12208,10 +12208,10 @@
       "ticker": "3260",
       "horizon_td": 5,
       "signal_close": 235.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 282.0,
+      "forward_return": 0.197452229299363,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12248,10 +12248,10 @@
       "ticker": "2383",
       "horizon_td": 5,
       "signal_close": 2810.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3965.0,
+      "forward_return": 0.41103202846975084,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12288,10 +12288,10 @@
       "ticker": "6274",
       "horizon_td": 5,
       "signal_close": 623.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 800.0,
+      "forward_return": 0.2841091492776886,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12328,10 +12328,10 @@
       "ticker": "3189",
       "horizon_td": 5,
       "signal_close": 470.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 579.0,
+      "forward_return": 0.23191489361702122,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12368,10 +12368,10 @@
       "ticker": "2368",
       "horizon_td": 5,
       "signal_close": 711.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1020.0,
+      "forward_return": 0.4345991561181435,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12408,10 +12408,10 @@
       "ticker": "2345",
       "horizon_td": 5,
       "signal_close": 1230.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1620.0,
+      "forward_return": 0.3170731707317074,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12448,10 +12448,10 @@
       "ticker": "3363",
       "horizon_td": 5,
       "signal_close": 256.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 286.5,
+      "forward_return": 0.11695906432748537,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12488,10 +12488,10 @@
       "ticker": "4979",
       "horizon_td": 5,
       "signal_close": 266.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 296.0,
+      "forward_return": 0.11278195488721798,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12528,10 +12528,10 @@
       "ticker": "6442",
       "horizon_td": 5,
       "signal_close": 864.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1040.0,
+      "forward_return": 0.20370370370370372,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12568,10 +12568,10 @@
       "ticker": "3163",
       "horizon_td": 5,
       "signal_close": 342.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 391.0,
+      "forward_return": 0.14327485380116967,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12608,10 +12608,10 @@
       "ticker": "2301",
       "horizon_td": 5,
       "signal_close": 175.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 210.5,
+      "forward_return": 0.19943019943019946,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12648,10 +12648,10 @@
       "ticker": "6282",
       "horizon_td": 5,
       "signal_close": 26.6,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 31.5,
+      "forward_return": 0.18421052631578938,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12688,10 +12688,10 @@
       "ticker": "6412",
       "horizon_td": 5,
       "signal_close": 48.25,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 50.4,
+      "forward_return": 0.04455958549222805,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12728,10 +12728,10 @@
       "ticker": "6781",
       "horizon_td": 5,
       "signal_close": 584.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 691.0,
+      "forward_return": 0.18321917808219168,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12768,10 +12768,10 @@
       "ticker": "2492",
       "horizon_td": 5,
       "signal_close": 187.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 229.0,
+      "forward_return": 0.22133333333333338,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12808,10 +12808,10 @@
       "ticker": "3357",
       "horizon_td": 5,
       "signal_close": 133.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 163.0,
+      "forward_return": 0.2255639097744362,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12848,10 +12848,10 @@
       "ticker": "3653",
       "horizon_td": 5,
       "signal_close": 3705.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 5210.0,
+      "forward_return": 0.4062078272604588,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12888,10 +12888,10 @@
       "ticker": "3017",
       "horizon_td": 5,
       "signal_close": 2205.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 3020.0,
+      "forward_return": 0.3696145124716552,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12928,10 +12928,10 @@
       "ticker": "3324",
       "horizon_td": 5,
       "signal_close": 794.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 872.0,
+      "forward_return": 0.09823677581863977,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -12968,10 +12968,10 @@
       "ticker": "6230",
       "horizon_td": 5,
       "signal_close": 82.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 84.1,
+      "forward_return": 0.025609756097561,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13008,10 +13008,10 @@
       "ticker": "3338",
       "horizon_td": 5,
       "signal_close": 40.25,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 43.55,
+      "forward_return": 0.0819875776397514,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13048,10 +13048,10 @@
       "ticker": "2382",
       "horizon_td": 5,
       "signal_close": 252.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 277.5,
+      "forward_return": 0.10119047619047628,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13088,10 +13088,10 @@
       "ticker": "3231",
       "horizon_td": 5,
       "signal_close": 147.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 167.0,
+      "forward_return": 0.1360544217687074,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13128,10 +13128,10 @@
       "ticker": "6669",
       "horizon_td": 5,
       "signal_close": 1325.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1735.0,
+      "forward_return": 0.3094339622641509,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13168,10 +13168,10 @@
       "ticker": "2317",
       "horizon_td": 5,
       "signal_close": 210.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 227.5,
+      "forward_return": 0.08333333333333326,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13208,10 +13208,10 @@
       "ticker": "2356",
       "horizon_td": 5,
       "signal_close": 39.25,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 42.4,
+      "forward_return": 0.08025477707006368,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13248,10 +13248,10 @@
       "ticker": "3711",
       "horizon_td": 5,
       "signal_close": 457.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 563.0,
+      "forward_return": 0.2319474835886215,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13288,10 +13288,10 @@
       "ticker": "2308",
       "horizon_td": 5,
       "signal_close": 900.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1165.0,
+      "forward_return": 0.2944444444444445,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13328,10 +13328,10 @@
       "ticker": "2379",
       "horizon_td": 5,
       "signal_close": 668.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 736.0,
+      "forward_return": 0.10179640718562877,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13368,10 +13368,10 @@
       "ticker": "3532",
       "horizon_td": 5,
       "signal_close": 186.5,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 200.5,
+      "forward_return": 0.07506702412868638,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13408,10 +13408,10 @@
       "ticker": "6182",
       "horizon_td": 5,
       "signal_close": 56.8,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 69.0,
+      "forward_return": 0.21478873239436624,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13448,10 +13448,10 @@
       "ticker": "1560",
       "horizon_td": 5,
       "signal_close": 523.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 720.0,
+      "forward_return": 0.37667304015296366,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -13488,10 +13488,10 @@
       "ticker": "3131",
       "horizon_td": 5,
       "signal_close": 1315.0,
-      "exit_date": null,
-      "exit_close": null,
-      "forward_return": null,
-      "status": "PENDING"
+      "exit_date": "2026-11-30",
+      "exit_close": 1605.0,
+      "forward_return": 0.2205323193916351,
+      "status": "READY"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -15684,8 +15684,8 @@
       "status": "PENDING"
     }
   ],
-  "ready_count": 406,
-  "pending_count": 1162,
+  "ready_count": 514,
+  "pending_count": 1054,
   "future_data_violation_count": 0,
   "formal_model_changed": false,
   "trade_decision_changed": false,
