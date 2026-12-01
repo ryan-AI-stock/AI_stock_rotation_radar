@@ -1,14 +1,14 @@
 {
   "model": "R1",
   "layer": "broad_selloff_transition_v0.1",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "NOT_TRIGGERED",
   "triggered": false,
   "session_complete": true,
   "coverage": 1.0,
-  "negative_share": 0.07407407407407407,
-  "universe_median_return": 0.08406379561242139,
-  "taiex_return": 0.046083909465941986,
+  "negative_share": 0.16666666666666666,
+  "universe_median_return": 0.04070812010715397,
+  "taiex_return": null,
   "automatic_trade_allowed": false,
   "formal_model_changed": false,
   "trade_decision_changed": false,
@@ -18,7 +18,9 @@
   "candidate_count": 0,
   "candidates": [],
   "active_pool_as_of": "2026-11-27",
-  "taiex_source_status": "READY",
-  "source_gaps": [],
+  "taiex_source_status": "SOURCE_GAP_BREADTH_FALLBACK",
+  "source_gaps": [
+    "TAIEX monthly source unavailable: 202612"
+  ],
   "note": "after-close official TAIEX return plus R1-universe breadth; research-only"
 }

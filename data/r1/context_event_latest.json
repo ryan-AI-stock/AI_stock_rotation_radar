@@ -1,7 +1,7 @@
 {
   "model": "R1",
   "layer": "context_event_v0.1",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "READY",
   "rows": [
     {
@@ -199,7 +199,7 @@
       "context_state": "NO_CONTEXT_CHANGE",
       "advisory_posture": "KEEP_EXISTING_PLAN",
       "broad_selloff": false,
-      "price_weak": true,
+      "price_weak": false,
       "monthly_revenue_state": "ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -338,7 +338,7 @@
       "context_state": "NO_CONTEXT_CHANGE",
       "advisory_posture": "KEEP_EXISTING_PLAN",
       "broad_selloff": false,
-      "price_weak": true,
+      "price_weak": false,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -485,7 +485,7 @@
       "context_state": "NO_CONTEXT_CHANGE",
       "advisory_posture": "KEEP_EXISTING_PLAN",
       "broad_selloff": false,
-      "price_weak": true,
+      "price_weak": false,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
