@@ -22,7 +22,18 @@ jobs:
           GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
           GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
           GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
-        run: python -m rotation_radar.publication_audit
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            if python -m rotation_radar.publication_audit; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 6 ]; then
+              exit 1
+            fi
+            # Retry only when all checks succeeded but some publications are late.
+            python -c 'import json, sys; result = json.load(open("publication-audit.json")); states = {row["status"] for row in result["artifacts"].values()}; sys.exit(not ("stale" in states and states <= {"current", "stale"}))'
+            sleep 60
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
