@@ -1,40 +1,40 @@
 {
   "completed": {
     "2330": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-05",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "2327": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-05",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "2344": {
-      "retrieved_at": "2026-11-27",
-      "row_count": 0,
-      "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "retrieved_at": "2026-12-05",
+      "source_url": "https://hk.investing.com/equities/winbond-consensus-estimates",
+      "row_count": 5,
+      "status": "READY"
     },
     "2376": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-05",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "2454": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-05",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "3037": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-05",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "6488": {
       "retrieved_at": "2026-11-27",
@@ -326,64 +326,23 @@
     }
   },
   "last_summary": {
-    "retrieved_at": "2026-11-27",
+    "retrieved_at": "2026-12-05",
     "requested_ticker_count": 54,
-    "ready_ticker_count": 8,
+    "ready_ticker_count": 1,
     "reused_ready_ticker_count": 0,
-    "source_gap_ticker_count": 46,
-    "new_evidence_row_count": 40,
+    "source_gap_ticker_count": 5,
+    "new_evidence_row_count": 5,
     "total_evidence_row_count": 138,
-    "attempted_ticker_count": 54,
-    "circuit_breaker_tripped": false,
-    "next_index": 0,
+    "attempted_ticker_count": 6,
+    "circuit_breaker_tripped": true,
+    "next_index": 6,
     "failures": {
-      "2408": "ValueError:identifiable_analyst_target_rows_missing",
-      "2337": "ValueError:identifiable_analyst_target_rows_missing",
-      "8299": "ValueError:identifiable_analyst_target_rows_missing",
-      "3260": "ValueError:identifiable_analyst_target_rows_missing",
-      "2383": "ValueError:identifiable_analyst_target_rows_missing",
-      "2368": "ValueError:identifiable_analyst_target_rows_missing",
-      "3363": "ValueError:identifiable_analyst_target_rows_missing",
-      "4979": "ValueError:identifiable_analyst_target_rows_missing",
-      "6442": "ValueError:identifiable_analyst_target_rows_missing",
-      "3163": "ValueError:identifiable_analyst_target_rows_missing",
-      "6282": "ValueError:identifiable_analyst_target_rows_missing",
-      "6412": "HTTPError:HTTP Error 429: ",
-      "6781": "HTTPError:HTTP Error 429: ",
-      "2492": "HTTPError:HTTP Error 429: ",
-      "3357": "HTTPError:HTTP Error 429: ",
-      "3653": "HTTPError:HTTP Error 429: ",
-      "3017": "HTTPError:HTTP Error 429: ",
-      "3324": "HTTPError:HTTP Error 429: ",
-      "6230": "HTTPError:HTTP Error 429: ",
-      "3338": "HTTPError:HTTP Error 429: ",
-      "2382": "HTTPError:HTTP Error 429: ",
-      "3231": "HTTPError:HTTP Error 429: ",
-      "6669": "HTTPError:HTTP Error 429: ",
-      "2317": "HTTPError:HTTP Error 429: ",
-      "2356": "HTTPError:HTTP Error 429: ",
-      "3711": "HTTPError:HTTP Error 429: ",
-      "2308": "HTTPError:HTTP Error 429: ",
-      "2379": "HTTPError:HTTP Error 429: ",
-      "3532": "HTTPError:HTTP Error 429: ",
-      "6182": "HTTPError:HTTP Error 429: ",
-      "1560": "HTTPError:HTTP Error 403: ",
-      "3131": "HTTPError:HTTP Error 429: ",
-      "2330": "HTTPError:HTTP Error 429: ",
-      "2327": "HTTPError:HTTP Error 429: ",
-      "2344": "HTTPError:HTTP Error 429: ",
-      "2376": "HTTPError:HTTP Error 429: ",
-      "2454": "HTTPError:HTTP Error 429: ",
-      "3037": "HTTPError:HTTP Error 429: ",
-      "6488": "HTTPError:HTTP Error 429: ",
-      "3661": "HTTPError:HTTP Error 429: ",
-      "3443": "HTTPError:HTTP Error 429: ",
-      "3035": "HTTPError:HTTP Error 429: ",
-      "2449": "HTTPError:HTTP Error 429: ",
-      "6223": "HTTPError:HTTP Error 429: ",
-      "6187": "HTTPError:HTTP Error 429: ",
-      "3583": "HTTPError:HTTP Error 429: "
+      "2330": "HTTPError:HTTP Error 403: ",
+      "2327": "HTTPError:HTTP Error 403: ",
+      "2376": "HTTPError:HTTP Error 403: ",
+      "2454": "HTTPError:HTTP Error 403: ",
+      "3037": "HTTPError:HTTP Error 403: "
     }
   },
-  "next_index": 0
+  "next_index": 6
 }
