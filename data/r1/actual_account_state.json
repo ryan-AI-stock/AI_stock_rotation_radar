@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "positions": [
     {
       "ticker": "2330",
       "company": "台積電",
       "shares": 2534,
-      "raw_close": 2315.0,
-      "market_value": 5866210.0
+      "raw_close": 2260.0,
+      "market_value": 5726840.0
     },
     {
       "ticker": "2327",
       "company": "國巨",
       "shares": 1800,
-      "raw_close": 399.5,
-      "market_value": 719100.0
+      "raw_close": 384.0,
+      "market_value": 691200.0
     },
     {
       "ticker": "2344",
       "company": "華邦電",
       "shares": 3000,
-      "raw_close": 120.0,
-      "market_value": 360000.0
+      "raw_close": 118.0,
+      "market_value": 354000.0
     },
     {
       "ticker": "2376",
       "company": "技嘉",
       "shares": 7000,
-      "raw_close": 270.5,
-      "market_value": 1893500.0
+      "raw_close": 258.5,
+      "market_value": 1809500.0
     },
     {
       "ticker": "2454",
       "company": "聯發科",
       "shares": 19,
-      "raw_close": 3995.0,
-      "market_value": 75905.0
+      "raw_close": 3850.0,
+      "market_value": 73150.0
     },
     {
       "ticker": "3037",
       "company": "欣興",
       "shares": 1176,
-      "raw_close": 826.0,
-      "market_value": 971376.0
+      "raw_close": 788.0,
+      "market_value": 926688.0
     },
     {
       "ticker": "6488",
       "company": "環球晶",
       "shares": 500,
-      "raw_close": 602.0,
-      "market_value": 301000.0
+      "raw_close": 578.0,
+      "market_value": 289000.0
     },
     {
       "ticker": "2408",
       "company": "南亞科",
       "shares": 1147,
-      "raw_close": 369.0,
-      "market_value": 423243.0
+      "raw_close": 358.5,
+      "market_value": 411199.5
     },
     {
       "ticker": "3081",
       "company": "聯亞",
       "shares": 220,
-      "raw_close": 1830.0,
-      "market_value": 402600.0
+      "raw_close": 1670.0,
+      "market_value": 367400.0
     },
     {
       "ticker": "2303",
       "company": "聯電",
       "shares": 5000,
-      "raw_close": 94.7,
-      "market_value": 473500.0
+      "raw_close": 91.5,
+      "market_value": 457500.0
     },
     {
       "ticker": "00631L",
       "company": "元大台灣50正2",
       "shares": 2500,
-      "raw_close": 29.02,
-      "market_value": 72550.0,
+      "raw_close": 27.38,
+      "market_value": 68450.0,
       "average_cost": 39.3212,
       "source": "Ryan broker screenshot supplied 2026-10-13"
     }
   ],
-  "equity_market_value": 11558984.0,
-  "visible_positions_market_value": 11558984.0,
+  "equity_market_value": 11174927.5,
+  "visible_positions_market_value": 11174927.5,
   "cash": 138151.0,
-  "nav": 11697135.0,
+  "nav": 11313078.5,
   "status": "READY",
   "gaps": [],
   "source": "r1_config_confirmed_shares_plus_official_raw_close",
-  "comparison_excluded_equity": 5866210.0,
+  "comparison_excluded_equity": 5726840.0,
   "comparison_excluded_cash_income": 17733.0,
-  "comparison_equity_market_value": 5692774.0,
+  "comparison_equity_market_value": 5448087.5,
   "comparison_cash": 120418.0,
-  "comparison_nav": 5813192.0
+  "comparison_nav": 5568505.5
 }
