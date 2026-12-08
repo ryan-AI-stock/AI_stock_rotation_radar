@@ -14,7 +14,7 @@
       "response_bytes": 71,
       "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261208&type=ALLBUT0999&response=json",
       "source_hash": "a5691b2512d7068ab2f69df75c3ef8fbc38dc565086422b1602656895c92c652",
-      "retrieved_at_utc": "2026-12-08T03:03:56+00:00",
+      "retrieved_at_utc": "2026-12-08T03:55:53+00:00",
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "response_bytes": 1630,
       "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/08&response=json",
       "source_hash": "be68f772e122d0c5319228f5f8500264e4b467b5a4bedd71872aad35b385b1e5",
-      "retrieved_at_utc": "2026-12-08T03:03:57+00:00",
+      "retrieved_at_utc": "2026-12-08T03:55:54+00:00",
       "error": "primary=200;fallback=200"
     }
   ],
