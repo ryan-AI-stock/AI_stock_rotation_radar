@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "positions": [
     {
       "ticker": "2330",
       "company": "台積電",
       "shares": 2534,
-      "raw_close": 2120.0,
-      "market_value": 5372080.0
+      "raw_close": 2110.0,
+      "market_value": 5346740.0
     },
     {
       "ticker": "2327",
       "company": "國巨",
       "shares": 1800,
-      "raw_close": 356.0,
-      "market_value": 640800.0
+      "raw_close": 367.5,
+      "market_value": 661500.0
     },
     {
       "ticker": "2344",
@@ -26,71 +26,71 @@
       "ticker": "2376",
       "company": "技嘉",
       "shares": 7000,
-      "raw_close": 247.5,
-      "market_value": 1732500.0
+      "raw_close": 234.0,
+      "market_value": 1638000.0
     },
     {
       "ticker": "2454",
       "company": "聯發科",
       "shares": 19,
-      "raw_close": 3605.0,
-      "market_value": 68495.0
+      "raw_close": 3795.0,
+      "market_value": 72105.0
     },
     {
       "ticker": "3037",
       "company": "欣興",
       "shares": 1176,
-      "raw_close": 670.0,
-      "market_value": 787920.0
+      "raw_close": 671.0,
+      "market_value": 789096.0
     },
     {
       "ticker": "6488",
       "company": "環球晶",
       "shares": 500,
-      "raw_close": 530.0,
-      "market_value": 265000.0
+      "raw_close": 549.0,
+      "market_value": 274500.0
     },
     {
       "ticker": "2408",
       "company": "南亞科",
       "shares": 1147,
-      "raw_close": 314.5,
-      "market_value": 360731.5
+      "raw_close": 325.0,
+      "market_value": 372775.0
     },
     {
       "ticker": "3081",
       "company": "聯亞",
       "shares": 220,
-      "raw_close": 1695.0,
-      "market_value": 372900.0
+      "raw_close": 1690.0,
+      "market_value": 371800.0
     },
     {
       "ticker": "2303",
       "company": "聯電",
       "shares": 5000,
-      "raw_close": 86.5,
-      "market_value": 432500.0
+      "raw_close": 88.1,
+      "market_value": 440500.0
     },
     {
       "ticker": "00631L",
       "company": "元大台灣50正2",
       "shares": 2500,
-      "raw_close": 24.15,
-      "market_value": 60375.0,
+      "raw_close": 24.57,
+      "market_value": 61425.0,
       "average_cost": 39.3212,
       "source": "Ryan broker screenshot supplied 2026-10-13"
     }
   ],
-  "equity_market_value": 10420301.5,
-  "visible_positions_market_value": 10420301.5,
+  "equity_market_value": 10355441.0,
+  "visible_positions_market_value": 10355441.0,
   "cash": 138151.0,
-  "nav": 10558452.5,
+  "nav": 10493592.0,
   "status": "READY",
   "gaps": [],
   "source": "r1_config_confirmed_shares_plus_official_raw_close",
-  "comparison_excluded_equity": 5372080.0,
+  "comparison_excluded_equity": 5346740.0,
   "comparison_excluded_cash_income": 17733.0,
-  "comparison_equity_market_value": 5048221.5,
+  "comparison_equity_market_value": 5008701.0,
   "comparison_cash": 120418.0,
-  "comparison_nav": 5168639.5
+  "comparison_nav": 5129119.0
 }
