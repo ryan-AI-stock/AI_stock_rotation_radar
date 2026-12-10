@@ -1,0 +1,45 @@
+{
+  "requested_date": "2026-12-10",
+  "status": "incomplete_source",
+  "calendar_state": "calendar_unknown_weekday",
+  "sources": [
+    {
+      "family": "official_raw_execution_ohlcv",
+      "market": "TWSE",
+      "requested_date": "2026-12-10",
+      "actual_source_date": "",
+      "status": "no_rows",
+      "row_count": 0,
+      "http_status": 200,
+      "response_bytes": 71,
+      "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261210&type=ALLBUT0999&response=json",
+      "source_hash": "a5691b2512d7068ab2f69df75c3ef8fbc38dc565086422b1602656895c92c652",
+      "retrieved_at_utc": "2026-12-10T04:20:27+00:00",
+      "error": ""
+    },
+    {
+      "family": "official_raw_execution_ohlcv",
+      "market": "TPEx",
+      "requested_date": "2026-12-10",
+      "actual_source_date": "",
+      "status": "blocked",
+      "row_count": 0,
+      "http_status": 200,
+      "response_bytes": 1630,
+      "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/10&response=json",
+      "source_hash": "32b7bd7107295a41a053cf10e4654d6dc30f8977eedfb64c0da5d869fe70668f",
+      "retrieved_at_utc": "2026-12-10T04:20:30+00:00",
+      "error": "primary=200;fallback=200"
+    }
+  ],
+  "future_data_violation_count": 0,
+  "formal_model_changed": false,
+  "trade_decision_changed": false,
+  "active_in_trade_decision": false,
+  "report_changed": false,
+  "portfolio_replay_executed": false,
+  "ready_for_strategy_replay": false,
+  "ready_for_formal": false,
+  "not_live_rule": true,
+  "forward_returns_live_rule_usage": false
+}
