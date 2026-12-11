@@ -1,34 +1,27 @@
 {
-  "start": "2026-12-10",
-  "end": "2026-12-10",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
   "requested_ticker_count": 54,
   "completed_trading_dates": 1,
   "market_closed_dates": 0,
   "blocked": [],
   "chip_source_gaps": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "margin_short",
       "market": "TWSE",
       "status": "no_rows",
       "error": ""
     },
     {
-      "date": "2026-12-10",
-      "family": "securities_lending",
-      "market": "TWSE",
-      "status": "no_rows",
-      "error": ""
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "margin_short",
       "market": "TPEx",
       "status": "no_rows",
       "error": ""
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "securities_lending",
       "market": "TPEx",
       "status": "no_rows",
@@ -37,14 +30,14 @@
   ],
   "required_chip_gaps": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "margin_short",
       "market": "TWSE",
       "status": "no_rows",
       "error": ""
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "margin_short",
       "market": "TPEx",
       "status": "no_rows",
@@ -53,14 +46,7 @@
   ],
   "optional_chip_gaps": [
     {
-      "date": "2026-12-10",
-      "family": "securities_lending",
-      "market": "TWSE",
-      "status": "no_rows",
-      "error": ""
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "family": "securities_lending",
       "market": "TPEx",
       "status": "no_rows",

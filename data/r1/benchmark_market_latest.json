@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rows": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "ticker": "00631",
       "company": "元大台灣50正2",
-      "raw_close": 24.57,
+      "raw_close": 21.6,
       "source": "official_raw_close"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "ticker": "2308",
       "company": "台達電",
-      "raw_close": 1045.0,
+      "raw_close": 955.0,
       "source": "official_raw_close"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "ticker": "2317",
       "company": "鴻海",
-      "raw_close": 213.0,
+      "raw_close": 206.0,
       "source": "official_raw_close"
     }
   ],
