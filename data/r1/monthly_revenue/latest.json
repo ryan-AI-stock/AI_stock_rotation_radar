@@ -1,34 +1,21 @@
 {
   "model": "R1",
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "periods": [
-    "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "rows": [
     {
       "ticker": "1560",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "1560",
-          "company": "中砂",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 899115000,
-          "prior_year_revenue_twd": 689622000,
-          "yoy": 0.3037,
-          "derived_yoy": 0.30377946,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "1560",
           "company": "中砂",
@@ -54,6 +41,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "1560",
+          "company": "中砂",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 949910000,
+          "prior_year_revenue_twd": 726848000,
+          "yoy": 0.3068,
+          "derived_yoy": 0.30688947,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -62,26 +62,13 @@
     },
     {
       "ticker": "2301",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2301",
-          "company": "光寶科",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 19592400000,
-          "prior_year_revenue_twd": 15648789000,
-          "yoy": 0.252,
-          "derived_yoy": 0.25200742,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2301",
           "company": "光寶科",
@@ -107,34 +94,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2301",
+          "company": "光寶科",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 22004825000,
+          "prior_year_revenue_twd": 14246280000,
+          "yoy": 0.5446,
+          "derived_yoy": 0.54460147,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2303",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2303",
-          "company": "聯電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 25044641000,
-          "prior_year_revenue_twd": 19159816000,
-          "yoy": 0.3071,
-          "derived_yoy": 0.30714413,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2303",
           "company": "聯電",
@@ -160,6 +148,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2303",
+          "company": "聯電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 24949570000,
+          "prior_year_revenue_twd": 21233847000,
+          "yoy": 0.17489999999999997,
+          "derived_yoy": 0.17499057,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -168,26 +169,13 @@
     },
     {
       "ticker": "2308",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2308",
-          "company": "台達電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 64586049000,
-          "prior_year_revenue_twd": 47859758000,
-          "yoy": 0.3494,
-          "derived_yoy": 0.34948549,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2308",
           "company": "台達電",
@@ -213,34 +201,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2308",
+          "company": "台達電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 71958955000,
+          "prior_year_revenue_twd": 50543404000,
+          "yoy": 0.42369999999999997,
+          "derived_yoy": 0.42370615,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2317",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2317",
-          "company": "鴻海",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 921766023000,
-          "prior_year_revenue_twd": 606512275000,
-          "yoy": 0.5196999999999999,
-          "derived_yoy": 0.51978132,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2317",
           "company": "鴻海",
@@ -266,34 +255,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2317",
+          "company": "鴻海",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1260797140000,
+          "prior_year_revenue_twd": 844275843000,
+          "yoy": 0.49329999999999996,
+          "derived_yoy": 0.49334741,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2327",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2327",
-          "company": "國巨*",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 16332196000,
-          "prior_year_revenue_twd": 10759050000,
-          "yoy": 0.5179,
-          "derived_yoy": 0.51799611,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2327",
           "company": "國巨*",
@@ -319,6 +309,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2327",
+          "company": "國巨*",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 18030797000,
+          "prior_year_revenue_twd": 12264829000,
+          "yoy": 0.47009999999999996,
+          "derived_yoy": 0.47012217,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -329,24 +332,11 @@
       "ticker": "2330",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2330",
-          "company": "台積電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 514805337000,
-          "prior_year_revenue_twd": 335771691000,
-          "yoy": 0.5332,
-          "derived_yoy": 0.53320054,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2330",
           "company": "台積電",
@@ -372,6 +362,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2330",
+          "company": "台積電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 561906541000,
+          "prior_year_revenue_twd": 343613802000,
+          "yoy": 0.6352,
+          "derived_yoy": 0.63528513,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -381,26 +384,13 @@
     },
     {
       "ticker": "2337",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2337",
-          "company": "旺宏",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 8145267000,
-          "prior_year_revenue_twd": 2557121000,
-          "yoy": 2.1853,
-          "derived_yoy": 2.18532717,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2337",
           "company": "旺宏",
@@ -426,34 +416,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2337",
+          "company": "旺宏",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 7980369000,
+          "prior_year_revenue_twd": 2444318000,
+          "yoy": 2.2647999999999997,
+          "derived_yoy": 2.26486529,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2344",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2344",
-          "company": "華邦電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 27308717000,
-          "prior_year_revenue_twd": 7012528000,
-          "yoy": 2.8942,
-          "derived_yoy": 2.89427564,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2344",
           "company": "華邦電",
@@ -479,6 +470,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2344",
+          "company": "華邦電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 30520196000,
+          "prior_year_revenue_twd": 8629567000,
+          "yoy": 2.5366999999999997,
+          "derived_yoy": 2.53670074,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -489,24 +493,11 @@
       "ticker": "2345",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2345",
-          "company": "智邦",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 40872511000,
-          "prior_year_revenue_twd": 25637808000,
-          "yoy": 0.5942000000000001,
-          "derived_yoy": 0.59422799,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2345",
           "company": "智邦",
@@ -532,6 +523,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2345",
+          "company": "智邦",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 46598799000,
+          "prior_year_revenue_twd": 22554331000,
+          "yoy": 1.0659999999999998,
+          "derived_yoy": 1.06606877,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -543,24 +547,11 @@
       "ticker": "2356",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2356",
-          "company": "英業達",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 83267681000,
-          "prior_year_revenue_twd": 61304263000,
-          "yoy": 0.3582,
-          "derived_yoy": 0.35826902,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2356",
           "company": "英業達",
@@ -586,6 +577,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2356",
+          "company": "英業達",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 85136298000,
+          "prior_year_revenue_twd": 52156348000,
+          "yoy": 0.6323,
+          "derived_yoy": 0.63232859,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -596,24 +600,11 @@
       "ticker": "2368",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2368",
-          "company": "金像電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 10383971000,
-          "prior_year_revenue_twd": 5886997000,
-          "yoy": 0.7637999999999999,
-          "derived_yoy": 0.7638825,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2368",
           "company": "金像電",
@@ -639,6 +630,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2368",
+          "company": "金像電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 9369261000,
+          "prior_year_revenue_twd": 5453347000,
+          "yoy": 0.718,
+          "derived_yoy": 0.71807534,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -647,26 +651,13 @@
     },
     {
       "ticker": "2376",
-      "state": "ACCELERATING",
+      "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2376",
-          "company": "技嘉",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 47400848000,
-          "prior_year_revenue_twd": 23888296000,
-          "yoy": 0.9842,
-          "derived_yoy": 0.98427079,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2376",
           "company": "技嘉",
@@ -692,35 +683,34 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2376",
+          "company": "技嘉",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 62952601000,
+          "prior_year_revenue_twd": 30729748000,
+          "yoy": 1.0485,
+          "derived_yoy": 1.04858826,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "YOY_RISING_THREE_MONTHS",
-        "LATEST_YOY_POSITIVE"
+        "THREE_MONTH_YOY_RULE_NOT_MET"
       ]
     },
     {
       "ticker": "2379",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2379",
-          "company": "瑞昱",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 12459133000,
-          "prior_year_revenue_twd": 9727390000,
-          "yoy": 0.2808,
-          "derived_yoy": 0.28083001,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2379",
           "company": "瑞昱",
@@ -746,34 +736,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2379",
+          "company": "瑞昱",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 13780816000,
+          "prior_year_revenue_twd": 8882406000,
+          "yoy": 0.5514,
+          "derived_yoy": 0.55147333,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2382",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2382",
-          "company": "廣達",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 423970932000,
-          "prior_year_revenue_twd": 152807846000,
-          "yoy": 1.7745,
-          "derived_yoy": 1.77453641,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2382",
           "company": "廣達",
@@ -799,6 +790,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2382",
+          "company": "廣達",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 370243708000,
+          "prior_year_revenue_twd": 192946811000,
+          "yoy": 0.9188,
+          "derived_yoy": 0.91889001,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -809,24 +813,11 @@
       "ticker": "2383",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2383",
-          "company": "台光電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 20145589000,
-          "prior_year_revenue_twd": 8764793000,
-          "yoy": 1.2984,
-          "derived_yoy": 1.29846717,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2383",
           "company": "台光電",
@@ -852,6 +843,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2383",
+          "company": "台光電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 26512098000,
+          "prior_year_revenue_twd": 8129128000,
+          "yoy": 2.2613,
+          "derived_yoy": 2.26137047,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -863,24 +867,11 @@
       "ticker": "2408",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2408",
-          "company": "南亞科",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 44690268000,
-          "prior_year_revenue_twd": 6762501000,
-          "yoy": 5.6085,
-          "derived_yoy": 5.60854143,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2408",
           "company": "南亞科",
@@ -906,6 +897,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2408",
+          "company": "南亞科",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 47328491000,
+          "prior_year_revenue_twd": 10168737000,
+          "yoy": 3.6543,
+          "derived_yoy": 3.65431361,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -914,26 +918,13 @@
     },
     {
       "ticker": "2449",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2449",
-          "company": "京元電子",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 4080093000,
-          "prior_year_revenue_twd": 3100894000,
-          "yoy": 0.3157,
-          "derived_yoy": 0.31577958,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2449",
           "company": "京元電子",
@@ -959,34 +950,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2449",
+          "company": "京元電子",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 4470154000,
+          "prior_year_revenue_twd": 3292565000,
+          "yoy": 0.3576,
+          "derived_yoy": 0.35765095,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2454",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2454",
-          "company": "聯發科",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 64183361000,
-          "prior_year_revenue_twd": 44546643000,
-          "yoy": 0.44079999999999997,
-          "derived_yoy": 0.44081252,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2454",
           "company": "聯發科",
@@ -1012,34 +1004,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2454",
+          "company": "聯發科",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 71505078000,
+          "prior_year_revenue_twd": 46895680000,
+          "yoy": 0.5246999999999999,
+          "derived_yoy": 0.52476898,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "2492",
-      "state": "ACCELERATING",
+      "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "2492",
-          "company": "華新科",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 4568665000,
-          "prior_year_revenue_twd": 3139068000,
-          "yoy": 0.45539999999999997,
-          "derived_yoy": 0.45542084,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "2492",
           "company": "華新科",
@@ -1065,35 +1058,34 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "2492",
+          "company": "華新科",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 4698085000,
+          "prior_year_revenue_twd": 3045857000,
+          "yoy": 0.5424,
+          "derived_yoy": 0.54245094,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "YOY_RISING_THREE_MONTHS",
-        "LATEST_YOY_POSITIVE"
+        "THREE_MONTH_YOY_RULE_NOT_MET"
       ]
     },
     {
       "ticker": "3017",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3017",
-          "company": "奇鋐",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 19481068000,
-          "prior_year_revenue_twd": 12622156000,
-          "yoy": 0.5434,
-          "derived_yoy": 0.54340257,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3017",
           "company": "奇鋐",
@@ -1119,6 +1111,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3017",
+          "company": "奇鋐",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 24130820000,
+          "prior_year_revenue_twd": 17382240000,
+          "yoy": 0.3882,
+          "derived_yoy": 0.3882457,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1129,24 +1134,11 @@
       "ticker": "3035",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3035",
-          "company": "智原",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1183747000,
-          "prior_year_revenue_twd": 911390000,
-          "yoy": 0.2988,
-          "derived_yoy": 0.29883694,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3035",
           "company": "智原",
@@ -1172,6 +1164,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3035",
+          "company": "智原",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1427766000,
+          "prior_year_revenue_twd": 1016327000,
+          "yoy": 0.4048,
+          "derived_yoy": 0.40482935,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1182,24 +1187,11 @@
       "ticker": "3037",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3037",
-          "company": "欣興",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 17745519000,
-          "prior_year_revenue_twd": 11356606000,
-          "yoy": 0.5625,
-          "derived_yoy": 0.56257239,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3037",
           "company": "欣興",
@@ -1225,6 +1217,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3037",
+          "company": "欣興",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 19751418000,
+          "prior_year_revenue_twd": 11541416000,
+          "yoy": 0.7112999999999999,
+          "derived_yoy": 0.71135136,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1236,24 +1241,11 @@
       "ticker": "3081",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3081",
-          "company": "聯亞",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 520469000,
-          "prior_year_revenue_twd": 185285000,
-          "yoy": 1.8090000000000002,
-          "derived_yoy": 1.80901854,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3081",
           "company": "聯亞",
@@ -1279,6 +1271,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3081",
+          "company": "聯亞",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 635968000,
+          "prior_year_revenue_twd": 210280000,
+          "yoy": 2.0243,
+          "derived_yoy": 2.02438653,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1289,24 +1294,11 @@
       "ticker": "3131",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3131",
-          "company": "弘塑",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 681351000,
-          "prior_year_revenue_twd": 475316000,
-          "yoy": 0.4334,
-          "derived_yoy": 0.43346952,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3131",
           "company": "弘塑",
@@ -1332,6 +1324,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3131",
+          "company": "弘塑",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 838583000,
+          "prior_year_revenue_twd": 565584000,
+          "yoy": 0.4826,
+          "derived_yoy": 0.48268515,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1342,24 +1347,11 @@
       "ticker": "3163",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3163",
-          "company": "波若威",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 205091000,
-          "prior_year_revenue_twd": 186973000,
-          "yoy": 0.0969,
-          "derived_yoy": 0.09690169,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3163",
           "company": "波若威",
@@ -1385,6 +1377,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3163",
+          "company": "波若威",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 311235000,
+          "prior_year_revenue_twd": 213422000,
+          "yoy": 0.4583,
+          "derived_yoy": 0.45830795,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1395,24 +1400,11 @@
       "ticker": "3189",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3189",
-          "company": "景碩",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 4809631000,
-          "prior_year_revenue_twd": 3421382000,
-          "yoy": 0.4057,
-          "derived_yoy": 0.4057568,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3189",
           "company": "景碩",
@@ -1438,6 +1430,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3189",
+          "company": "景碩",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 5472054000,
+          "prior_year_revenue_twd": 3521383000,
+          "yoy": 0.5539000000000001,
+          "derived_yoy": 0.55395025,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1449,24 +1454,11 @@
       "ticker": "3231",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3231",
-          "company": "緯創",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 460065063000,
-          "prior_year_revenue_twd": 172642595000,
-          "yoy": 1.6647999999999998,
-          "derived_yoy": 1.66484099,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3231",
           "company": "緯創",
@@ -1492,6 +1484,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3231",
+          "company": "緯創",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 560866508000,
+          "prior_year_revenue_twd": 280624451000,
+          "yoy": 0.9986,
+          "derived_yoy": 0.99863735,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1502,24 +1507,11 @@
       "ticker": "3260",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3260",
-          "company": "威剛",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 18925261000,
-          "prior_year_revenue_twd": 4982863000,
-          "yoy": 2.798,
-          "derived_yoy": 2.7980697,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3260",
           "company": "威剛",
@@ -1545,6 +1537,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3260",
+          "company": "威剛",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 15687538000,
+          "prior_year_revenue_twd": 5597912000,
+          "yoy": 1.8022999999999998,
+          "derived_yoy": 1.80239096,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1553,26 +1558,13 @@
     },
     {
       "ticker": "3324",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3324",
-          "company": "雙鴻",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 3141249000,
-          "prior_year_revenue_twd": 1878969000,
-          "yoy": 0.6717,
-          "derived_yoy": 0.67179395,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3324",
           "company": "雙鴻",
@@ -1598,34 +1590,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3324",
+          "company": "雙鴻",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 4186386000,
+          "prior_year_revenue_twd": 2443608000,
+          "yoy": 0.7131000000000001,
+          "derived_yoy": 0.71319868,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "3338",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3338",
-          "company": "泰碩",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 462010000,
-          "prior_year_revenue_twd": 285196000,
-          "yoy": 0.6199,
-          "derived_yoy": 0.61997363,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3338",
           "company": "泰碩",
@@ -1651,6 +1644,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3338",
+          "company": "泰碩",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 280104000,
+          "prior_year_revenue_twd": 297198000,
+          "yoy": -0.0575,
+          "derived_yoy": -0.05751721,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1661,24 +1667,11 @@
       "ticker": "3357",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3357",
-          "company": "臺慶科",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 815423000,
-          "prior_year_revenue_twd": 532722000,
-          "yoy": 0.5306000000000001,
-          "derived_yoy": 0.53067266,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3357",
           "company": "臺慶科",
@@ -1704,6 +1697,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3357",
+          "company": "臺慶科",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 860009000,
+          "prior_year_revenue_twd": 601326000,
+          "yoy": 0.4301,
+          "derived_yoy": 0.43018762,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1714,24 +1720,11 @@
       "ticker": "3363",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3363",
-          "company": "上詮",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 204482000,
-          "prior_year_revenue_twd": 180642000,
-          "yoy": 0.1319,
-          "derived_yoy": 0.13197374,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3363",
           "company": "上詮",
@@ -1757,6 +1750,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3363",
+          "company": "上詮",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 214443000,
+          "prior_year_revenue_twd": 125440000,
+          "yoy": 0.7095,
+          "derived_yoy": 0.70952647,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1768,24 +1774,11 @@
       "ticker": "3443",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3443",
-          "company": "創意",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 5840094000,
-          "prior_year_revenue_twd": 2767549000,
-          "yoy": 1.1101999999999999,
-          "derived_yoy": 1.11020437,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3443",
           "company": "創意",
@@ -1811,6 +1804,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3443",
+          "company": "創意",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 8601174000,
+          "prior_year_revenue_twd": 3936093000,
+          "yoy": 1.1852,
+          "derived_yoy": 1.18520599,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1821,24 +1827,11 @@
       "ticker": "3532",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3532",
-          "company": "台勝科",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1331863000,
-          "prior_year_revenue_twd": 1030234000,
-          "yoy": 0.2927,
-          "derived_yoy": 0.29277717,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3532",
           "company": "台勝科",
@@ -1864,6 +1857,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3532",
+          "company": "台勝科",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1428449000,
+          "prior_year_revenue_twd": 1082448000,
+          "yoy": 0.3196,
+          "derived_yoy": 0.31964676,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1874,24 +1880,11 @@
       "ticker": "3583",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3583",
-          "company": "辛耘",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1068346000,
-          "prior_year_revenue_twd": 904939000,
-          "yoy": 0.1805,
-          "derived_yoy": 0.18057239,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3583",
           "company": "辛耘",
@@ -1917,6 +1910,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3583",
+          "company": "辛耘",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1083998000,
+          "prior_year_revenue_twd": 957864000,
+          "yoy": 0.1316,
+          "derived_yoy": 0.13168258,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -1925,26 +1931,13 @@
     },
     {
       "ticker": "3653",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3653",
-          "company": "健策",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 3225888000,
-          "prior_year_revenue_twd": 1689803000,
-          "yoy": 0.909,
-          "derived_yoy": 0.909032,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3653",
           "company": "健策",
@@ -1970,34 +1963,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3653",
+          "company": "健策",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 3469682000,
+          "prior_year_revenue_twd": 1701437000,
+          "yoy": 1.0392000000000001,
+          "derived_yoy": 1.03926563,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "3661",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3661",
-          "company": "世芯-KY",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 8776286000,
-          "prior_year_revenue_twd": 2349049000,
-          "yoy": 2.7361,
-          "derived_yoy": 2.73610172,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_1.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3661",
           "company": "世芯-KY",
@@ -2023,6 +2017,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3661",
+          "company": "世芯-KY",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 10544618000,
+          "prior_year_revenue_twd": 1698309000,
+          "yoy": 5.2088,
+          "derived_yoy": 5.20889249,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2032,26 +2039,13 @@
     },
     {
       "ticker": "3711",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "3711",
-          "company": "日月光投控",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 82247374000,
-          "prior_year_revenue_twd": 56465628000,
-          "yoy": 0.45649999999999996,
-          "derived_yoy": 0.45659186,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "3711",
           "company": "日月光投控",
@@ -2077,34 +2071,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "3711",
+          "company": "日月光投控",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 95029729000,
+          "prior_year_revenue_twd": 58819584000,
+          "yoy": 0.6156,
+          "derived_yoy": 0.61561376,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "4979",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "4979",
-          "company": "華星光",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 545866000,
-          "prior_year_revenue_twd": 397141000,
-          "yoy": 0.37439999999999996,
-          "derived_yoy": 0.37448916,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "4979",
           "company": "華星光",
@@ -2130,6 +2125,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "4979",
+          "company": "華星光",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 572048000,
+          "prior_year_revenue_twd": 414874000,
+          "yoy": 0.3788,
+          "derived_yoy": 0.37884755,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2138,26 +2146,13 @@
     },
     {
       "ticker": "6182",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6182",
-          "company": "合晶",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1004466000,
-          "prior_year_revenue_twd": 837265000,
-          "yoy": 0.1996,
-          "derived_yoy": 0.19969902,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6182",
           "company": "合晶",
@@ -2183,34 +2178,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6182",
+          "company": "合晶",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1055618000,
+          "prior_year_revenue_twd": 816608000,
+          "yoy": 0.2926,
+          "derived_yoy": 0.29268633,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "6187",
       "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6187",
-          "company": "萬潤",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1108737000,
-          "prior_year_revenue_twd": 546012000,
-          "yoy": 1.0306,
-          "derived_yoy": 1.03060922,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6187",
           "company": "萬潤",
@@ -2236,6 +2232,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6187",
+          "company": "萬潤",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1018674000,
+          "prior_year_revenue_twd": 304379000,
+          "yoy": 2.3467,
+          "derived_yoy": 2.34672891,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2245,26 +2254,13 @@
     },
     {
       "ticker": "6223",
-      "state": "ACCELERATING",
+      "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6223",
-          "company": "旺矽",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 2048171000,
-          "prior_year_revenue_twd": 1205695000,
-          "yoy": 0.6987000000000001,
-          "derived_yoy": 0.6987472,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6223",
           "company": "旺矽",
@@ -2290,35 +2286,34 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6223",
+          "company": "旺矽",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 2313103000,
+          "prior_year_revenue_twd": 1287652000,
+          "yoy": 0.7963,
+          "derived_yoy": 0.79637278,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "YOY_RISING_THREE_MONTHS",
-        "LATEST_YOY_POSITIVE"
+        "THREE_MONTH_YOY_RULE_NOT_MET"
       ]
     },
     {
       "ticker": "6230",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6230",
-          "company": "尼得科超眾",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 759277000,
-          "prior_year_revenue_twd": 765856000,
-          "yoy": -0.0085,
-          "derived_yoy": -0.00859039,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6230",
           "company": "尼得科超眾",
@@ -2344,6 +2339,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6230",
+          "company": "尼得科超眾",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 735897000,
+          "prior_year_revenue_twd": 769713000,
+          "yoy": -0.043899999999999995,
+          "derived_yoy": -0.04393326,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2354,24 +2362,11 @@
       "ticker": "6274",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6274",
-          "company": "台燿",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 5914540000,
-          "prior_year_revenue_twd": 2544064000,
-          "yoy": 1.3248,
-          "derived_yoy": 1.32483931,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6274",
           "company": "台燿",
@@ -2397,6 +2392,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6274",
+          "company": "台燿",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 6410503000,
+          "prior_year_revenue_twd": 3024742000,
+          "yoy": 1.1193,
+          "derived_yoy": 1.1193553,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2405,26 +2413,13 @@
     },
     {
       "ticker": "6282",
-      "state": "NOT_ACCELERATING",
+      "state": "ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6282",
-          "company": "康舒",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 3708827000,
-          "prior_year_revenue_twd": 2678369000,
-          "yoy": 0.3847,
-          "derived_yoy": 0.3847334,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6282",
           "company": "康舒",
@@ -2450,34 +2445,35 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6282",
+          "company": "康舒",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 4351890000,
+          "prior_year_revenue_twd": 3201729000,
+          "yoy": 0.3592,
+          "derived_yoy": 0.35923122,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
-        "THREE_MONTH_YOY_RULE_NOT_MET"
+        "YOY_RISING_THREE_MONTHS",
+        "LATEST_YOY_POSITIVE"
       ]
     },
     {
       "ticker": "6412",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6412",
-          "company": "群電",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 2469056000,
-          "prior_year_revenue_twd": 3073466000,
-          "yoy": -0.1966,
-          "derived_yoy": -0.1966542,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6412",
           "company": "群電",
@@ -2503,6 +2499,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6412",
+          "company": "群電",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 2431128000,
+          "prior_year_revenue_twd": 2574987000,
+          "yoy": -0.0558,
+          "derived_yoy": -0.05586785,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2513,24 +2522,11 @@
       "ticker": "6442",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6442",
-          "company": "光聖",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1628177000,
-          "prior_year_revenue_twd": 645477000,
-          "yoy": 1.5224000000000002,
-          "derived_yoy": 1.52243999,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6442",
           "company": "光聖",
@@ -2556,6 +2552,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6442",
+          "company": "光聖",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1626628000,
+          "prior_year_revenue_twd": 809742000,
+          "yoy": 1.0088,
+          "derived_yoy": 1.00882256,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2566,24 +2575,11 @@
       "ticker": "6488",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6488",
-          "company": "環球晶",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 4764363000,
-          "prior_year_revenue_twd": 4427620000,
-          "yoy": 0.076,
-          "derived_yoy": 0.07605508,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6488",
           "company": "環球晶",
@@ -2609,6 +2605,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6488",
+          "company": "環球晶",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 5035382000,
+          "prior_year_revenue_twd": 4711626000,
+          "yoy": 0.0687,
+          "derived_yoy": 0.06871428,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2619,24 +2628,11 @@
       "ticker": "6669",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6669",
-          "company": "緯穎",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 144311808000,
-          "prior_year_revenue_twd": 95978718000,
-          "yoy": 0.5035000000000001,
-          "derived_yoy": 0.50358133,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6669",
           "company": "緯穎",
@@ -2662,6 +2658,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6669",
+          "company": "緯穎",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 171565687000,
+          "prior_year_revenue_twd": 96885487000,
+          "yoy": 0.7707999999999999,
+          "derived_yoy": 0.77080894,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2672,24 +2681,11 @@
       "ticker": "6781",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "6781",
-          "company": "AES-KY",
-          "market": "TWSE",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 1750881000,
-          "prior_year_revenue_twd": 1382568000,
-          "yoy": 0.2663,
-          "derived_yoy": 0.26639775,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_1.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "6781",
           "company": "AES-KY",
@@ -2715,6 +2711,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "6781",
+          "company": "AES-KY",
+          "market": "TWSE",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 1850209000,
+          "prior_year_revenue_twd": 1480011000,
+          "yoy": 0.2501,
+          "derived_yoy": 0.25013192,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2725,24 +2734,11 @@
       "ticker": "8299",
       "state": "NOT_ACCELERATING",
       "periods": [
-        "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "observations": [
-        {
-          "ticker": "8299",
-          "company": "群聯",
-          "market": "TPEx",
-          "revenue_year_month": "2026-08",
-          "revenue_twd": 28275661000,
-          "prior_year_revenue_twd": 5933811000,
-          "yoy": 3.7651,
-          "derived_yoy": 3.76517722,
-          "available_date": "2026-09-10",
-          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html",
-          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
-        },
         {
           "ticker": "8299",
           "company": "群聯",
@@ -2768,6 +2764,19 @@
           "available_date": "2026-11-10",
           "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
           "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
+        },
+        {
+          "ticker": "8299",
+          "company": "群聯",
+          "market": "TPEx",
+          "revenue_year_month": "2026-11",
+          "revenue_twd": 30215566000,
+          "prior_year_revenue_twd": 7021586000,
+          "yoy": 3.3032,
+          "derived_yoy": 3.30323947,
+          "available_date": "2026-12-10",
+          "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "source_type": "MOPS_MONTHLY_REVENUE_STATIC_HTML"
         }
       ],
       "reasons": [
@@ -2780,38 +2789,6 @@
     "requested": 52
   },
   "attempts": [
-    {
-      "period": "2026-08",
-      "market": "TWSE",
-      "company_type": 0,
-      "status": "OK",
-      "row_count": 995,
-      "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html"
-    },
-    {
-      "period": "2026-08",
-      "market": "TWSE",
-      "company_type": 1,
-      "status": "OK",
-      "row_count": 91,
-      "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_1.html"
-    },
-    {
-      "period": "2026-08",
-      "market": "TPEx",
-      "company_type": 0,
-      "status": "OK",
-      "row_count": 865,
-      "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html"
-    },
-    {
-      "period": "2026-08",
-      "market": "TPEx",
-      "company_type": 1,
-      "status": "OK",
-      "row_count": 30,
-      "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_1.html"
-    },
     {
       "period": "2026-09",
       "market": "TWSE",
@@ -2875,10 +2852,42 @@
       "status": "OK",
       "row_count": 30,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_1.html"
+    },
+    {
+      "period": "2026-11",
+      "market": "TWSE",
+      "company_type": 0,
+      "status": "OK",
+      "row_count": 983,
+      "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
+    },
+    {
+      "period": "2026-11",
+      "market": "TWSE",
+      "company_type": 1,
+      "status": "OK",
+      "row_count": 91,
+      "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html"
+    },
+    {
+      "period": "2026-11",
+      "market": "TPEx",
+      "company_type": 0,
+      "status": "OK",
+      "row_count": 862,
+      "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
+    },
+    {
+      "period": "2026-11",
+      "market": "TPEx",
+      "company_type": 1,
+      "status": "OK",
+      "row_count": 30,
+      "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_1.html"
     }
   ],
   "future_data_violation_count": 0,
-  "generated_at": "2026-12-05T19:20:37.466267+00:00",
+  "generated_at": "2026-12-13T02:56:15.491015+00:00",
   "formal_model_changed": false,
   "trade_decision_changed": false,
   "active_in_trade_decision": false,

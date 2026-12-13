@@ -37,22 +37,22 @@
       "error": "HTTPError:HTTP Error 403: "
     },
     "6488": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-13",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "3661": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-13",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "3443": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-13",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "3035": {
       "retrieved_at": "2026-11-27",
@@ -326,23 +326,21 @@
     }
   },
   "last_summary": {
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-13",
     "requested_ticker_count": 54,
-    "ready_ticker_count": 1,
+    "ready_ticker_count": 0,
     "reused_ready_ticker_count": 0,
-    "source_gap_ticker_count": 5,
-    "new_evidence_row_count": 5,
+    "source_gap_ticker_count": 3,
+    "new_evidence_row_count": 0,
     "total_evidence_row_count": 138,
-    "attempted_ticker_count": 6,
+    "attempted_ticker_count": 3,
     "circuit_breaker_tripped": true,
-    "next_index": 6,
+    "next_index": 9,
     "failures": {
-      "2330": "HTTPError:HTTP Error 403: ",
-      "2327": "HTTPError:HTTP Error 403: ",
-      "2376": "HTTPError:HTTP Error 403: ",
-      "2454": "HTTPError:HTTP Error 403: ",
-      "3037": "HTTPError:HTTP Error 403: "
+      "6488": "HTTPError:HTTP Error 403: ",
+      "3661": "HTTPError:HTTP Error 403: ",
+      "3443": "HTTPError:HTTP Error 403: "
     }
   },
-  "next_index": 6
+  "next_index": 9
 }

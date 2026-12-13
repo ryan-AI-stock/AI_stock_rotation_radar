@@ -1,7 +1,7 @@
 {
   "model": "R1",
   "version": "r1-v0.4-active-pool-research-v0.1",
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "structural_universe_count": 52,
   "weekly_snapshot_coverage": {
     "actual": 52,
@@ -19,7 +19,7 @@
   "quality_gate_rejected_count": 0,
   "rows": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "1560",
       "company": "中砂",
       "themes": [
@@ -32,26 +32,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.12824427480916034,
+          "price_change": -0.14208389715832204,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.12824427480916034,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.14208389715832204,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.10463378176382654,
+          "price_change": -0.1267217630853994,
           "eps_revision": 0.025993096477678,
-          "price_eps_gap": -0.07864068528614854,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.1527148595630774,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": 0.06330935251798553,
+          "price_change": -0.1974683544303798,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2301",
       "company": "光寶科",
       "themes": [
@@ -73,31 +73,31 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.11508951406649626,
+          "price_change": -0.0986238532110092,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.11508951406649626,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.0986238532110092,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.101010101010101,
+          "price_change": -0.1511879049676026,
           "eps_revision": 0.019827866513600245,
-          "price_eps_gap": -0.08118223449650075,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.17101577148120284,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.29220779220779225,
+          "price_change": -0.29061371841155237,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -105,13 +105,13 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2303",
       "company": "聯電",
       "themes": [
@@ -131,19 +131,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.04571428571428582,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.04571428571428582,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.08852459016393432,
+          "eps_revision": 0.0070764827128113605,
+          "price_eps_gap": 0.09560107287674569,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": -0.005434782608695676,
-          "eps_revision": 0.017984984629112022,
-          "price_eps_gap": 0.023419767237807698,
+          "price_change": -0.17832512315270932,
+          "eps_revision": 0.02518873777474151,
+          "price_eps_gap": 0.20351386092745083,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.2961538461538461,
+          "price_change": -0.4064056939501779,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2308",
       "company": "台達電",
       "themes": [
@@ -165,31 +165,31 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.06666666666666665,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.06666666666666665,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.20416666666666672,
+          "eps_revision": -0.001261969371196825,
+          "price_eps_gap": 0.2029046972954699,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.13744075829383884,
-          "eps_revision": -0.014788480376918156,
-          "price_eps_gap": -0.152229238670757,
-          "state": "NEGATIVE_DIVERGENCE"
+          "price_change": -0.22983870967741937,
+          "eps_revision": -0.016031787138832798,
+          "price_eps_gap": 0.21380692253858657,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.34246575342465757,
+          "price_change": -0.4104938271604939,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -197,17 +197,63 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2317",
       "company": "鴻海",
       "themes": [
         "AI伺服器／機櫃系統"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "POSITIVE",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
+      "six_month_risk_gate": "DATA_MISSING",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.07623318385650224,
+          "eps_revision": 0.0,
+          "price_eps_gap": 0.07623318385650224,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "4w": {
+          "price_change": -0.1452282157676349,
+          "eps_revision": 0.05350333511950245,
+          "price_eps_gap": 0.19873155088713734,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "12w": {
+          "price_change": -0.16935483870967738,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "EPS_REVISION_4W_12W_NOT_MATURE",
+        "MONTHLY_REVENUE_ACCELERATION",
+        "EVIDENCE_FAMILIES_2",
+        "EARNINGS_VISIBILITY_NOT_READY"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "2327",
+      "company": "國巨",
+      "themes": [
+        "高階被動元件"
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
@@ -223,19 +269,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.0182648401826484,
+          "price_change": -0.13802083333333337,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.0182648401826484,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.13802083333333337,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.006681514476614692,
-          "eps_revision": 0.05350333511950245,
-          "price_eps_gap": 0.06018484959611714,
+          "price_change": -0.194647201946472,
+          "eps_revision": 0.01752162496838605,
+          "price_eps_gap": 0.21216882691485806,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.12890625,
+          "price_change": -0.3915441176470589,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -249,53 +295,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "ticker": "2327",
-      "company": "國巨",
-      "themes": [
-        "高階被動元件"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": 0.11627906976744184,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.11627906976744184,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "4w": {
-          "price_change": 0.02673796791443861,
-          "eps_revision": 0.01752162496838605,
-          "price_eps_gap": -0.009216342946052558,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "12w": {
-          "price_change": -0.3167259786476868,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2330",
       "company": "台積電",
       "themes": [
@@ -308,26 +308,26 @@
       "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.03669724770642202,
+          "price_change": -0.11061946902654862,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.03669724770642202,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.11061946902654862,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.058548009367681564,
+          "price_change": -0.14468085106382977,
           "eps_revision": 0.005215754358790958,
-          "price_eps_gap": -0.053332255008890606,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.14989660542262073,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.06224066390041494,
+          "price_change": -0.1659751037344398,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -341,9 +341,55 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2337",
       "company": "旺宏",
+      "themes": [
+        "HBM／DRAM／高速儲存"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "POSITIVE",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
+      "six_month_risk_gate": "DATA_MISSING",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.14484679665738165,
+          "eps_revision": 0.0,
+          "price_eps_gap": 0.14484679665738165,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "4w": {
+          "price_change": -0.22864321608040195,
+          "eps_revision": -0.04400616838114613,
+          "price_eps_gap": 0.18463704769925582,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "12w": {
+          "price_change": -0.4840336134453782,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "EPS_REVISION_4W_12W_NOT_MATURE",
+        "MONTHLY_REVENUE_ACCELERATION",
+        "EVIDENCE_FAMILIES_2",
+        "EARNINGS_VISIBILITY_NOT_READY"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "2344",
+      "company": "華邦電",
       "themes": [
         "HBM／DRAM／高速儲存"
       ],
@@ -361,19 +407,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.09785932721712531,
+          "price_change": -0.14406779661016944,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.09785932721712531,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.14406779661016944,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.05277044854881263,
-          "eps_revision": -0.04400616838114613,
-          "price_eps_gap": 0.008764280167666505,
+          "price_change": -0.19199999999999995,
+          "eps_revision": -0.044268788092328815,
+          "price_eps_gap": 0.14773121190767113,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.4090534979423869,
+          "price_change": -0.4110787172011662,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -387,53 +433,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "ticker": "2344",
-      "company": "華邦電",
-      "themes": [
-        "HBM／DRAM／高速儲存"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": 0.13461538461538458,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.13461538461538458,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "4w": {
-          "price_change": -0.020746887966805017,
-          "eps_revision": -0.044268788092328815,
-          "price_eps_gap": -0.023521900125523798,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "12w": {
-          "price_change": -0.32183908045977017,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2345",
       "company": "智邦",
       "themes": [
@@ -446,26 +446,26 @@
       "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.006430868167202508,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.006430868167202508,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.019169329073482455,
+          "eps_revision": 0.0016623067463841235,
+          "price_eps_gap": 0.02083163581986658,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.22265625,
-          "eps_revision": 0.021375122102453403,
-          "price_eps_gap": -0.2012811278975466,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": 0.009868421052631637,
+          "eps_revision": 0.023072960858513403,
+          "price_eps_gap": 0.013204539805881765,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.25476190476190474,
+          "price_change": -0.18567639257294433,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -479,7 +479,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2356",
       "company": "英業達",
       "themes": [
@@ -499,19 +499,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": -0.0011933174224344478,
+          "price_change": -0.04540023894862599,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.0011933174224344478,
+          "price_eps_gap": 0.04540023894862599,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.20437262357414454,
+          "price_change": -0.13246471226927248,
           "eps_revision": -0.0671267066642095,
-          "price_eps_gap": 0.13724591690993504,
+          "price_eps_gap": 0.06533800560506298,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.38,
+          "price_change": -0.35564516129032253,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -525,7 +525,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2368",
       "company": "金像電",
       "themes": [
@@ -538,26 +538,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "EARNINGS_LEADS_PRICE",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": -0.06566200215285256,
+          "price_change": -0.2534562211981567,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.06566200215285256,
+          "price_eps_gap": 0.2534562211981567,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.06765067650676504,
+          "price_change": -0.370873786407767,
           "eps_revision": 0.02864499209121618,
-          "price_eps_gap": -0.03900568441554886,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.3995187784989832,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.16937799043062196,
+          "price_change": -0.370873786407767,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -571,11 +571,57 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2376",
       "company": "技嘉",
       "themes": [
         "AI伺服器／機櫃系統"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "DATA_MISSING",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
+      "six_month_risk_gate": "DATA_MISSING",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.12572533849129597,
+          "eps_revision": 0.004629329962073214,
+          "price_eps_gap": 0.13035466845336918,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "4w": {
+          "price_change": -0.204225352112676,
+          "eps_revision": 0.06385612364511473,
+          "price_eps_gap": 0.26808147575779073,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "12w": {
+          "price_change": -0.35243553008595985,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "EPS_REVISION_4W_12W_NOT_MATURE",
+        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "EVIDENCE_FAMILIES_2",
+        "EARNINGS_VISIBILITY_NOT_READY"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "2379",
+      "company": "瑞昱",
+      "themes": [
+        "高速網路／交換器／光模組"
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
@@ -591,19 +637,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": -0.054844606946983565,
+          "price_change": -0.07614942528735635,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.054844606946983565,
+          "price_eps_gap": 0.07614942528735635,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.1325503355704698,
-          "eps_revision": 0.058953876735091226,
-          "price_eps_gap": 0.19150421230556103,
+          "price_change": -0.15171503957783639,
+          "eps_revision": 0.017643691113782056,
+          "price_eps_gap": 0.16935873069161844,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.2839335180055401,
+          "price_change": -0.08664772727272729,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -617,53 +663,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "ticker": "2379",
-      "company": "瑞昱",
-      "themes": [
-        "高速網路／交換器／光模組"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "POSITIVE_DIVERGENCE",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": -0.07814569536423843,
-          "eps_revision": 0.0,
-          "price_eps_gap": 0.07814569536423843,
-          "state": "EARNINGS_LEADS_PRICE"
-        },
-        "4w": {
-          "price_change": -0.016949152542372836,
-          "eps_revision": 0.017643691113782056,
-          "price_eps_gap": 0.03459284365615489,
-          "state": "POSITIVE_DIVERGENCE"
-        },
-        "12w": {
-          "price_change": -0.02384291725105192,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2382",
       "company": "廣達",
       "themes": [
@@ -683,19 +683,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": -0.02877697841726623,
+          "price_change": -0.031481481481481444,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.02877697841726623,
+          "price_eps_gap": 0.031481481481481444,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.07056798623063687,
+          "price_change": -0.054249547920434016,
           "eps_revision": -0.01480380000559367,
-          "price_eps_gap": 0.0557641862250432,
+          "price_eps_gap": 0.039445747914840346,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.21739130434782605,
+          "price_change": -0.22288261515601782,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -709,7 +709,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2383",
       "company": "台光電",
       "themes": [
@@ -722,26 +722,26 @@
       "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.23994452149791945,
+          "price_change": -0.19686800894854584,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.23994452149791945,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.19686800894854584,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.17015706806282727,
+          "price_change": -0.14827995255041515,
           "eps_revision": 0.029036360475031442,
-          "price_eps_gap": -0.14112070758779582,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.1773163130254466,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.1745152354570637,
+          "price_change": -0.3308480894687791,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2408",
       "company": "南亞科",
       "themes": [
@@ -768,26 +768,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.16396103896103886,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.16396103896103886,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.15481171548117156,
+          "eps_revision": -0.0077081648353816146,
+          "price_eps_gap": 0.14710355064578995,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.04366812227074246,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.04366812227074246,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.1962864721485411,
+          "eps_revision": -0.0077081648353816146,
+          "price_eps_gap": 0.1885783073131595,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.2772177419354839,
+          "price_change": -0.38539553752535494,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -801,7 +801,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2449",
       "company": "京元電子",
       "themes": [
@@ -809,31 +809,31 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.09239130434782616,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.09239130434782616,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.18656716417910446,
+          "eps_revision": -0.00022143489813997164,
+          "price_eps_gap": 0.1863457292809645,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.024271844660194164,
-          "eps_revision": -0.06312755516953317,
-          "price_eps_gap": -0.038855710509339,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.23419203747072603,
+          "eps_revision": -0.06333501142392439,
+          "price_eps_gap": 0.17085702604680164,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.23282442748091603,
+          "price_change": -0.3783269961977186,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -841,13 +841,13 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2454",
       "company": "聯發科",
       "themes": [
@@ -855,31 +855,31 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.04619565217391308,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.04619565217391308,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.09480519480519478,
+          "eps_revision": 0.00022399974039455373,
+          "price_eps_gap": 0.09502919454558933,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.13569321533923295,
-          "eps_revision": 0.04695467905706807,
-          "price_eps_gap": -0.08873853628216488,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.154126213592233,
+          "eps_revision": 0.047189196633381725,
+          "price_eps_gap": 0.20131541022561472,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.12797281993204979,
+          "price_change": -0.23991275899672848,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -887,13 +887,13 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "2492",
       "company": "華新科",
       "themes": [
@@ -901,9 +901,9 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "POSITIVE",
+      "one_month_catalyst_state": "DATA_MISSING",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "ACCELERATING",
+      "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
       "price_catch_up": "DATA_MISSING",
@@ -913,19 +913,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.2517985611510791,
+          "price_change": -0.1839080459770115,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": 0.009671179883945946,
+          "price_change": -0.2552447552447552,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.12562814070351758,
+          "price_change": -0.3162118780096308,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -933,13 +933,13 @@
       },
       "reasons": [
         "CONSENSUS_NOT_ACTIONABLE",
-        "MONTHLY_REVENUE_ACCELERATION",
+        "NO_VERIFIED_EVENT_IN_WINDOW",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3017",
       "company": "奇鋐",
       "themes": [
@@ -952,26 +952,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.017825311942959,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.017825311942959,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.1996497373029772,
+          "eps_revision": 0.011861939747829453,
+          "price_eps_gap": 0.21151167705080665,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.23593073593073588,
-          "eps_revision": 0.01834585094560781,
-          "price_eps_gap": -0.21758488498512807,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.2483552631578947,
+          "eps_revision": 0.0304254080719768,
+          "price_eps_gap": 0.2787806712298715,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.20028011204481788,
+          "price_change": -0.3219584569732937,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -985,7 +985,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3035",
       "company": "智原",
       "themes": [
@@ -998,26 +998,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.12012012012012008,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.12012012012012008,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.0857908847184986,
+          "eps_revision": 0.011860852786947707,
+          "price_eps_gap": 0.09765173750544631,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.161993769470405,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.161993769470405,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.13010204081632648,
+          "eps_revision": 0.011860852786947707,
+          "price_eps_gap": 0.1419628936032742,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": 0.03899721448467974,
+          "price_change": 0.005899705014749346,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1031,7 +1031,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3037",
       "company": "欣興",
       "themes": [
@@ -1044,26 +1044,26 @@
       "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.2198142414860682,
+          "price_change": -0.23350253807106602,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.2198142414860682,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.23350253807106602,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.08390646492434661,
+          "price_change": -0.23057324840764326,
           "eps_revision": 0.031598102291059416,
-          "price_eps_gap": -0.0523083626332872,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.2621713506987027,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.12638580931263854,
+          "price_change": -0.3817809621289662,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1077,7 +1077,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3081",
       "company": "聯亞",
       "themes": [
@@ -1097,19 +1097,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.19713261648745517,
+          "price_change": -0.08682634730538918,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.19713261648745517,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.08682634730538918,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.04571428571428571,
+          "price_change": -0.27725118483412325,
           "eps_revision": 0.03523216121654005,
-          "price_eps_gap": 0.08094644693082576,
+          "price_eps_gap": 0.3124833460506633,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.473186119873817,
+          "price_change": -0.45729537366548045,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1123,7 +1123,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3131",
       "company": "弘塑",
       "themes": [
@@ -1136,26 +1136,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.11301369863013688,
+          "price_change": -0.1876923076923077,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.11301369863013688,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.1876923076923077,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.12847222222222232,
+          "price_change": -0.239193083573487,
           "eps_revision": -0.04092939416384489,
-          "price_eps_gap": -0.1694016163860672,
-          "state": "NEGATIVE_DIVERGENCE"
+          "price_eps_gap": 0.19826368940964212,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.31865828092243187,
+          "price_change": -0.432258064516129,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1169,7 +1169,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3163",
       "company": "波若威",
       "themes": [
@@ -1183,26 +1183,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.16877637130801681,
+          "price_change": -0.08664259927797835,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.16877637130801681,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.08664259927797835,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.051898734177215244,
+          "price_change": -0.25,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.051898734177215244,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.25,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.4638709677419355,
+          "price_change": -0.43358208955223876,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1216,7 +1216,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3189",
       "company": "景碩",
       "themes": [
@@ -1236,19 +1236,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.09280303030303028,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.09280303030303028,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.2590987868284229,
+          "eps_revision": 0.006411772139124583,
+          "price_eps_gap": 0.2655105589675475,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": -0.14008941877794334,
-          "eps_revision": 0.07979172984443972,
-          "price_eps_gap": 0.21988114862238306,
+          "price_change": -0.3600299401197605,
+          "eps_revision": 0.0867151083739135,
+          "price_eps_gap": 0.446745048493674,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.29548229548229543,
+          "price_change": -0.47992700729927007,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1262,7 +1262,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3231",
       "company": "緯創",
       "themes": [
@@ -1275,26 +1275,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "EARNINGS_LEADS_PRICE",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.012345679012345734,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.012345679012345734,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.09146341463414631,
+          "eps_revision": 0.004176548395657731,
+          "price_eps_gap": 0.09563996302980404,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.02499999999999991,
-          "eps_revision": 0.14953399217082564,
-          "price_eps_gap": 0.12453399217082572,
-          "state": "EARNINGS_LEADS_PRICE"
+          "price_change": -0.1286549707602339,
+          "eps_revision": 0.15433507652158074,
+          "price_eps_gap": 0.28299004728181465,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.1717171717171717,
+          "price_change": -0.1967654986522911,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1308,7 +1308,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3260",
       "company": "威剛",
       "themes": [
@@ -1328,19 +1328,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.003629764065335772,
+          "price_change": -0.07233273056057865,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.003629764065335772,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.07233273056057865,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.07679465776293826,
+          "price_change": -0.1506622516556292,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.07679465776293826,
+          "price_eps_gap": 0.1506622516556292,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.3096129837702871,
+          "price_change": -0.36273291925465834,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1355,7 +1355,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3324",
       "company": "雙鴻",
       "themes": [
@@ -1363,9 +1363,9 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
       "price_catch_up": "POSITIVE_DIVERGENCE",
@@ -1375,19 +1375,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.14856429463171028,
+          "price_change": -0.11304347826086958,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.14856429463171028,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.11304347826086958,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.12796208530805686,
+          "price_change": -0.28421052631578947,
           "eps_revision": 0.028780731539782778,
-          "price_eps_gap": 0.15674281684783964,
+          "price_eps_gap": 0.31299125785557225,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.3804713804713805,
+          "price_change": -0.4,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1395,13 +1395,13 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3338",
       "company": "泰碩",
       "themes": [
@@ -1421,19 +1421,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.07847800237812153,
+          "price_change": -0.173098125689085,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": -0.1345419847328243,
+          "price_change": -0.27884615384615385,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.30657492354740057,
+          "price_change": -0.43609022556390986,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1447,7 +1447,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3357",
       "company": "臺慶科",
       "themes": [
@@ -1467,19 +1467,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.07516339869281041,
+          "price_change": -0.07294832826747721,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": 0.06129032258064515,
+          "price_change": -0.1384180790960452,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.23130841121495327,
+          "price_change": -0.24129353233830841,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1493,7 +1493,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3363",
       "company": "上詮",
       "themes": [
@@ -1513,19 +1513,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.16314779270633406,
+          "price_change": -0.19636963696369636,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.16314779270633406,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.19636963696369636,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.15950069348127605,
+          "price_change": -0.35325365205843295,
           "eps_revision": -0.02738893103741047,
-          "price_eps_gap": 0.13211176244386558,
+          "price_eps_gap": 0.3258647210210225,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.5877551020408163,
+          "price_change": -0.6424375917767988,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1539,7 +1539,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3443",
       "company": "創意",
       "themes": [
@@ -1552,26 +1552,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "EARNINGS_LEADS_PRICE",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.3222003929273085,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.3222003929273085,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.1210995542347697,
+          "eps_revision": 0.0010824785818117633,
+          "price_eps_gap": 0.12218203281658147,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": 0.0846091861402094,
-          "eps_revision": 0.14167197971918344,
-          "price_eps_gap": 0.057062793578974036,
-          "state": "EARNINGS_LEADS_PRICE"
+          "price_change": -0.3130081300813008,
+          "eps_revision": 0.14290781518468432,
+          "price_eps_gap": 0.4559159452659851,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": 0.1583476764199656,
+          "price_change": -0.03349673202614378,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1585,7 +1585,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3532",
       "company": "台勝科",
       "themes": [
@@ -1605,19 +1605,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.12328767123287676,
+          "price_change": -0.1658536585365854,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": -0.2007797270955166,
+          "price_change": -0.4203389830508475,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.48621553884711777,
+          "price_change": -0.5957446808510638,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1631,7 +1631,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3583",
       "company": "辛耘",
       "themes": [
@@ -1644,26 +1644,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.15451174289245984,
+          "price_change": -0.18843683083511775,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.15451174289245984,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.18843683083511775,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.09882352941176475,
+          "price_change": -0.2465208747514911,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.09882352941176475,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.2465208747514911,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.3431786216596343,
+          "price_change": -0.4616477272727273,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1677,7 +1677,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "3653",
       "company": "健策",
       "themes": [
@@ -1685,9 +1685,9 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
       "price_catch_up": "POSITIVE_DIVERGENCE",
@@ -1697,65 +1697,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.04401228249744116,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.04401228249744116,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.07450980392156858,
+          "eps_revision": 0.00405971920486814,
+          "price_eps_gap": 0.07856952312643672,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "4w": {
-          "price_change": -0.02392344497607657,
-          "eps_revision": 0.1807524761516779,
-          "price_eps_gap": 0.20467592112775446,
+          "price_change": -0.11693171188026197,
+          "eps_revision": 0.1855459996553066,
+          "price_eps_gap": 0.30247771153556857,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.13191489361702124,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "ticker": "3661",
-      "company": "世芯-KY",
-      "themes": [
-        "AI運算晶片／ASIC／先進製程"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "POSITIVE",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": 0.17385257301808066,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.17385257301808066,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "4w": {
-          "price_change": 0.49116607773851584,
-          "eps_revision": 0.10203268510842567,
-          "price_eps_gap": -0.38913339263009017,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "12w": {
-          "price_change": 0.0,
+          "price_change": -0.18126626192541195,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1769,39 +1723,39 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "ticker": "3711",
-      "company": "日月光投控",
+      "date": "2026-12-11",
+      "ticker": "3661",
+      "company": "世芯-KY",
       "themes": [
-        "先進封裝／測試／設備"
+        "AI運算晶片／ASIC／先進製程"
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.1264591439688716,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.1264591439688716,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.10781990521327012,
+          "eps_revision": -0.004005010058654834,
+          "price_eps_gap": 0.10381489515461528,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.09867172675521818,
-          "eps_revision": 0.03142007526970003,
-          "price_eps_gap": -0.06725165148551815,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_change": -0.06343283582089554,
+          "eps_revision": 0.09761903311960007,
+          "price_eps_gap": 0.1610518689404956,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.015306122448979553,
+          "price_change": 0.03150684931506853,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1809,13 +1763,59 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
+      "ticker": "3711",
+      "company": "日月光投控",
+      "themes": [
+        "先進封裝／測試／設備"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "POSITIVE",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
+      "six_month_risk_gate": "DATA_MISSING",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.15371329879101903,
+          "eps_revision": 0.008027206479272131,
+          "price_eps_gap": 0.16174050527029116,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "4w": {
+          "price_change": -0.1806020066889632,
+          "eps_revision": 0.03969949718075627,
+          "price_eps_gap": 0.22030150386971947,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "12w": {
+          "price_change": -0.2071197411003236,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "EPS_REVISION_4W_12W_NOT_MATURE",
+        "MONTHLY_REVENUE_ACCELERATION",
+        "EVIDENCE_FAMILIES_2",
+        "EARNINGS_VISIBILITY_NOT_READY"
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "ticker": "4979",
       "company": "華星光",
       "themes": [
@@ -1829,26 +1829,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.2560296846011132,
+          "price_change": -0.12259970457902514,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.2560296846011132,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.12259970457902514,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.06782334384858046,
+          "price_change": -0.21635883905013198,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.06782334384858046,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.21635883905013198,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.4618441971383148,
+          "price_change": -0.44067796610169496,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1862,7 +1862,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6182",
       "company": "合晶",
       "themes": [
@@ -1870,9 +1870,9 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "MEDIUM",
       "price_catch_up": "DATA_MISSING",
@@ -1882,19 +1882,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.10268562401263814,
+          "price_change": -0.153295128939828,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": 0.011594202898550732,
+          "price_change": -0.28795180722891567,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.37117117117117115,
+          "price_change": -0.4344497607655502,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1902,13 +1902,13 @@
       },
       "reasons": [
         "CONSENSUS_NOT_ACTIONABLE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6187",
       "company": "萬潤",
       "themes": [
@@ -1928,19 +1928,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.16883116883116878,
+          "price_change": -0.12469135802469133,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.16883116883116878,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.12469135802469133,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.0625,
+          "price_change": -0.2560335781741868,
           "eps_revision": -0.002978732913917259,
-          "price_eps_gap": 0.05952126708608274,
+          "price_eps_gap": 0.25305484526026956,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.3793103448275862,
+          "price_change": -0.43279999999999996,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1954,7 +1954,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6223",
       "company": "旺矽",
       "themes": [
@@ -1962,31 +1962,31 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "POSITIVE",
+      "one_month_catalyst_state": "DATA_MISSING",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "ACCELERATING",
+      "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.26081424936386766,
+          "price_change": -0.19677093844601412,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.26081424936386766,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.19677093844601412,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.43831640058055155,
+          "price_change": -0.14775160599571735,
           "eps_revision": -0.033795671864228494,
-          "price_eps_gap": -0.47211207244478004,
-          "state": "NEGATIVE_DIVERGENCE"
+          "price_eps_gap": 0.11395593413148886,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "12w": {
-          "price_change": -0.03879728419010664,
+          "price_change": -0.29181494661921703,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -1994,13 +1994,13 @@
       },
       "reasons": [
         "EPS_REVISION_4W_12W_NOT_MATURE",
-        "MONTHLY_REVENUE_ACCELERATION",
+        "NO_VERIFIED_EVENT_IN_WINDOW",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6230",
       "company": "尼得科超眾",
       "themes": [
@@ -2020,19 +2020,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.04955527318932651,
+          "price_change": -0.06658595641646492,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": -0.0962800875273524,
+          "price_change": -0.1238636363636364,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.25248868778280553,
+          "price_change": -0.27264150943396237,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2046,7 +2046,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6274",
       "company": "台燿",
       "themes": [
@@ -2066,19 +2066,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.09090909090909083,
+          "price_change": -0.27898550724637683,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.09090909090909083,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.27898550724637683,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.08609271523178808,
+          "price_change": -0.38706365503080087,
           "eps_revision": 0.03345779706666052,
-          "price_eps_gap": 0.1195505122984486,
+          "price_eps_gap": 0.4205214520974614,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.39340659340659345,
+          "price_change": -0.5626373626373626,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2092,7 +2092,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6282",
       "company": "康舒",
       "themes": [
@@ -2100,9 +2100,9 @@
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
+      "one_month_catalyst_state": "POSITIVE",
       "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "monthly_revenue_acceleration": "ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "MEDIUM",
       "price_catch_up": "DATA_MISSING",
@@ -2112,19 +2112,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.2169491525423728,
+          "price_change": -0.09470752089136503,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "4w": {
-          "price_change": 0.10973724884080371,
+          "price_change": -0.05660377358490576,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
         },
         "12w": {
-          "price_change": -0.18409090909090908,
+          "price_change": -0.23976608187134507,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2132,111 +2132,17 @@
       },
       "reasons": [
         "CONSENSUS_NOT_ACTIONABLE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "MONTHLY_REVENUE_ACCELERATION",
         "EVIDENCE_FAMILIES_2",
         "EARNINGS_VISIBILITY_NOT_READY"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6412",
       "company": "群電",
       "themes": [
         "電源供應／HVDC／BBU"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": 0.09477756286266925,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.09477756286266925,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "4w": {
-          "price_change": 0.00891265597147961,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.00891265597147961,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "12w": {
-          "price_change": -0.2687338501291989,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "ESTIMATE_DISPERSION_DATA_MISSING",
-        "EPS_REVISION_4W_12W_NOT_MATURE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "ticker": "6442",
-      "company": "光聖",
-      "themes": [
-        "高速網路／交換器／光模組",
-        "矽光子／CPO／高速光互連"
-      ],
-      "active_pool_eligible": false,
-      "active_pool_rank": null,
-      "one_month_catalyst_state": "DATA_MISSING",
-      "recent_catalyst_event_count": 0,
-      "monthly_revenue_acceleration": "NOT_ACCELERATING",
-      "six_month_earnings_visibility": "DATA_MISSING",
-      "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
-      "six_month_risk_gate": "DATA_MISSING",
-      "data_confidence": "LOW_CONFIDENCE",
-      "weekly_snapshot_status": "READY",
-      "official_financial_status": "READY",
-      "catch_up_details": {
-        "1w": {
-          "price_change": 0.17864693446088786,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.17864693446088786,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "4w": {
-          "price_change": 0.1094527363184079,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.1094527363184079,
-          "state": "PRICE_LEADS_EARNINGS"
-        },
-        "12w": {
-          "price_change": -0.36467236467236464,
-          "eps_revision": null,
-          "price_eps_gap": null,
-          "state": "DATA_MISSING"
-        }
-      },
-      "reasons": [
-        "CONSENSUS_NOT_ACTIONABLE",
-        "NO_VERIFIED_EVENT_IN_WINDOW",
-        "EVIDENCE_FAMILIES_2",
-        "EARNINGS_VISIBILITY_NOT_READY"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "ticker": "6488",
-      "company": "環球晶",
-      "themes": [
-        "半導體材料／矽晶圓／製程耗材"
       ],
       "active_pool_eligible": false,
       "active_pool_rank": null,
@@ -2252,19 +2158,113 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.13111545988258322,
-          "eps_revision": 0.0,
-          "price_eps_gap": -0.13111545988258322,
+          "price_change": -0.11484098939929321,
+          "eps_revision": -0.18636336779911367,
+          "price_eps_gap": -0.07152237839982045,
           "state": "PRICE_LEADS_EARNINGS"
         },
         "4w": {
-          "price_change": 0.12890625,
-          "eps_revision": -0.10947868730886234,
-          "price_eps_gap": -0.23838493730886234,
-          "state": "NEGATIVE_DIVERGENCE"
+          "price_change": -0.06877323420074344,
+          "eps_revision": -0.18636336779911367,
+          "price_eps_gap": -0.11759013359837023,
+          "state": "PRICE_LEADS_EARNINGS"
         },
         "12w": {
-          "price_change": -0.4108053007135576,
+          "price_change": -0.3202170963364992,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "ESTIMATE_DISPERSION_LOW_CONFIDENCE",
+        "EPS_REVISION_4W_12W_NOT_MATURE",
+        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "EVIDENCE_FAMILIES_2",
+        "EPS_4W_MAJOR_DOWNREVISION"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "6442",
+      "company": "光聖",
+      "themes": [
+        "高速網路／交換器／光模組",
+        "矽光子／CPO／高速光互連"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "DATA_MISSING",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "EARNINGS_LEADS_PRICE",
+      "six_month_risk_gate": "DATA_MISSING",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.19461883408071745,
+          "eps_revision": 0.0,
+          "price_eps_gap": 0.19461883408071745,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "4w": {
+          "price_change": -0.2258620689655172,
+          "eps_revision": 0.0,
+          "price_eps_gap": 0.2258620689655172,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "12w": {
+          "price_change": -0.4622754491017964,
+          "eps_revision": null,
+          "price_eps_gap": null,
+          "state": "DATA_MISSING"
+        }
+      },
+      "reasons": [
+        "CONSENSUS_NOT_ACTIONABLE",
+        "NO_VERIFIED_EVENT_IN_WINDOW",
+        "EVIDENCE_FAMILIES_2",
+        "EARNINGS_VISIBILITY_NOT_READY"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "6488",
+      "company": "環球晶",
+      "themes": [
+        "半導體材料／矽晶圓／製程耗材"
+      ],
+      "active_pool_eligible": false,
+      "active_pool_rank": null,
+      "one_month_catalyst_state": "DATA_MISSING",
+      "recent_catalyst_event_count": 0,
+      "monthly_revenue_acceleration": "NOT_ACCELERATING",
+      "six_month_earnings_visibility": "DATA_MISSING",
+      "bottleneck_scarcity": "HIGH",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
+      "six_month_risk_gate": "FAIL",
+      "data_confidence": "LOW_CONFIDENCE",
+      "weekly_snapshot_status": "READY",
+      "official_financial_status": "READY",
+      "catch_up_details": {
+        "1w": {
+          "price_change": -0.12629757785467133,
+          "eps_revision": 0.0058848214419737754,
+          "price_eps_gap": 0.1321823992966451,
+          "state": "POSITIVE_DIVERGENCE"
+        },
+        "4w": {
+          "price_change": -0.19841269841269837,
+          "eps_revision": -0.10423812839340285,
+          "price_eps_gap": 0.09417457001929552,
+          "state": "EARNINGS_LEADS_PRICE"
+        },
+        "12w": {
+          "price_change": -0.44013303769401335,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2278,7 +2278,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6669",
       "company": "緯穎",
       "themes": [
@@ -2298,19 +2298,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": -0.07185628742514971,
+          "price_change": -0.09677419354838712,
           "eps_revision": 0.0,
-          "price_eps_gap": 0.07185628742514971,
+          "price_eps_gap": 0.09677419354838712,
           "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.003215434083601254,
+          "price_change": -0.1437308868501529,
           "eps_revision": 0.019123463021096354,
-          "price_eps_gap": 0.022338897104697608,
+          "price_eps_gap": 0.16285434987124925,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.3957115009746589,
+          "price_change": -0.3939393939393939,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2324,7 +2324,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "6781",
       "company": "AES-KY",
       "themes": [
@@ -2344,19 +2344,19 @@
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.0690184049079754,
+          "price_change": -0.13629842180774754,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.0690184049079754,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.13629842180774754,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": -0.01134751773049647,
+          "price_change": -0.20685111989459815,
           "eps_revision": 0.011545979985519983,
-          "price_eps_gap": 0.022893497716016453,
+          "price_eps_gap": 0.21839709988011813,
           "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.37488789237668163,
+          "price_change": -0.4009950248756219,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"
@@ -2370,7 +2370,7 @@
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "ticker": "8299",
       "company": "群聯",
       "themes": [
@@ -2383,26 +2383,26 @@
       "monthly_revenue_acceleration": "NOT_ACCELERATING",
       "six_month_earnings_visibility": "DATA_MISSING",
       "bottleneck_scarcity": "HIGH",
-      "price_catch_up": "PRICE_LEADS_EARNINGS",
+      "price_catch_up": "POSITIVE_DIVERGENCE",
       "six_month_risk_gate": "DATA_MISSING",
       "data_confidence": "LOW_CONFIDENCE",
       "weekly_snapshot_status": "READY",
       "official_financial_status": "READY",
       "catch_up_details": {
         "1w": {
-          "price_change": 0.11392405063291133,
+          "price_change": -0.125,
           "eps_revision": 0.0,
-          "price_eps_gap": -0.11392405063291133,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.125,
+          "state": "EARNINGS_LEADS_PRICE"
         },
         "4w": {
-          "price_change": 0.17333333333333334,
+          "price_change": -0.060975609756097615,
           "eps_revision": 0.048474003394888276,
-          "price_eps_gap": -0.12485932993844506,
-          "state": "PRICE_LEADS_EARNINGS"
+          "price_eps_gap": 0.10944961315098589,
+          "state": "POSITIVE_DIVERGENCE"
         },
         "12w": {
-          "price_change": -0.12655086848635233,
+          "price_change": -0.22613065326633164,
           "eps_revision": null,
           "price_eps_gap": null,
           "state": "DATA_MISSING"

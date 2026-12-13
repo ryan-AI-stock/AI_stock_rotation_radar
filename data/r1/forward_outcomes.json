@@ -17842,10 +17842,2170 @@
       "exit_close": null,
       "forward_return": null,
       "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2330",
+      "horizon_td": 5,
+      "signal_close": 2010.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2330",
+      "horizon_td": 20,
+      "signal_close": 2010.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2330",
+      "horizon_td": 60,
+      "signal_close": 2010.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2330",
+      "horizon_td": 130,
+      "signal_close": 2010.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2327",
+      "horizon_td": 5,
+      "signal_close": 331.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2327",
+      "horizon_td": 20,
+      "signal_close": 331.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2327",
+      "horizon_td": 60,
+      "signal_close": 331.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2327",
+      "horizon_td": 130,
+      "signal_close": 331.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2344",
+      "horizon_td": 5,
+      "signal_close": 101.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2344",
+      "horizon_td": 20,
+      "signal_close": 101.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2344",
+      "horizon_td": 60,
+      "signal_close": 101.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2344",
+      "horizon_td": 130,
+      "signal_close": 101.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2376",
+      "horizon_td": 5,
+      "signal_close": 226.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2376",
+      "horizon_td": 20,
+      "signal_close": 226.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2376",
+      "horizon_td": 60,
+      "signal_close": 226.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2376",
+      "horizon_td": 130,
+      "signal_close": 226.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2454",
+      "horizon_td": 5,
+      "signal_close": 3485.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2454",
+      "horizon_td": 20,
+      "signal_close": 3485.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2454",
+      "horizon_td": 60,
+      "signal_close": 3485.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2454",
+      "horizon_td": 130,
+      "signal_close": 3485.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3037",
+      "horizon_td": 5,
+      "signal_close": 604.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3037",
+      "horizon_td": 20,
+      "signal_close": 604.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3037",
+      "horizon_td": 60,
+      "signal_close": 604.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3037",
+      "horizon_td": 130,
+      "signal_close": 604.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6488",
+      "horizon_td": 5,
+      "signal_close": 505.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6488",
+      "horizon_td": 20,
+      "signal_close": 505.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6488",
+      "horizon_td": 60,
+      "signal_close": 505.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6488",
+      "horizon_td": 130,
+      "signal_close": 505.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3661",
+      "horizon_td": 5,
+      "signal_close": 3765.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3661",
+      "horizon_td": 20,
+      "signal_close": 3765.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3661",
+      "horizon_td": 60,
+      "signal_close": 3765.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3661",
+      "horizon_td": 130,
+      "signal_close": 3765.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3443",
+      "horizon_td": 5,
+      "signal_close": 5915.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3443",
+      "horizon_td": 20,
+      "signal_close": 5915.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3443",
+      "horizon_td": 60,
+      "signal_close": 5915.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3443",
+      "horizon_td": 130,
+      "signal_close": 5915.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3035",
+      "horizon_td": 5,
+      "signal_close": 170.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3035",
+      "horizon_td": 20,
+      "signal_close": 170.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3035",
+      "horizon_td": 60,
+      "signal_close": 170.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3035",
+      "horizon_td": 130,
+      "signal_close": 170.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2449",
+      "horizon_td": 5,
+      "signal_close": 163.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2449",
+      "horizon_td": 20,
+      "signal_close": 163.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2449",
+      "horizon_td": 60,
+      "signal_close": 163.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2449",
+      "horizon_td": 130,
+      "signal_close": 163.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6223",
+      "horizon_td": 5,
+      "signal_close": 3980.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6223",
+      "horizon_td": 20,
+      "signal_close": 3980.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6223",
+      "horizon_td": 60,
+      "signal_close": 3980.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6223",
+      "horizon_td": 130,
+      "signal_close": 3980.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6187",
+      "horizon_td": 5,
+      "signal_close": 709.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6187",
+      "horizon_td": 20,
+      "signal_close": 709.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6187",
+      "horizon_td": 60,
+      "signal_close": 709.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6187",
+      "horizon_td": 130,
+      "signal_close": 709.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3583",
+      "horizon_td": 5,
+      "signal_close": 379.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3583",
+      "horizon_td": 20,
+      "signal_close": 379.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3583",
+      "horizon_td": 60,
+      "signal_close": 379.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3583",
+      "horizon_td": 130,
+      "signal_close": 379.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2408",
+      "horizon_td": 5,
+      "signal_close": 303.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2408",
+      "horizon_td": 20,
+      "signal_close": 303.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2408",
+      "horizon_td": 60,
+      "signal_close": 303.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2408",
+      "horizon_td": 130,
+      "signal_close": 303.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3081",
+      "horizon_td": 5,
+      "signal_close": 1525.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3081",
+      "horizon_td": 20,
+      "signal_close": 1525.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3081",
+      "horizon_td": 60,
+      "signal_close": 1525.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3081",
+      "horizon_td": 130,
+      "signal_close": 1525.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2303",
+      "horizon_td": 5,
+      "signal_close": 83.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2303",
+      "horizon_td": 20,
+      "signal_close": 83.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2303",
+      "horizon_td": 60,
+      "signal_close": 83.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2303",
+      "horizon_td": 130,
+      "signal_close": 83.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3008",
+      "horizon_td": 5,
+      "signal_close": 3895.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3008",
+      "horizon_td": 20,
+      "signal_close": 3895.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3008",
+      "horizon_td": 60,
+      "signal_close": 3895.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3008",
+      "horizon_td": 130,
+      "signal_close": 3895.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3406",
+      "horizon_td": 5,
+      "signal_close": 627.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3406",
+      "horizon_td": 20,
+      "signal_close": 627.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3406",
+      "horizon_td": 60,
+      "signal_close": 627.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3406",
+      "horizon_td": 130,
+      "signal_close": 627.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2337",
+      "horizon_td": 5,
+      "signal_close": 61.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2337",
+      "horizon_td": 20,
+      "signal_close": 61.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2337",
+      "horizon_td": 60,
+      "signal_close": 61.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2337",
+      "horizon_td": 130,
+      "signal_close": 61.4,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "8299",
+      "horizon_td": 5,
+      "signal_close": 1540.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "8299",
+      "horizon_td": 20,
+      "signal_close": 1540.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "8299",
+      "horizon_td": 60,
+      "signal_close": 1540.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "8299",
+      "horizon_td": 130,
+      "signal_close": 1540.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3260",
+      "horizon_td": 5,
+      "signal_close": 256.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3260",
+      "horizon_td": 20,
+      "signal_close": 256.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3260",
+      "horizon_td": 60,
+      "signal_close": 256.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3260",
+      "horizon_td": 130,
+      "signal_close": 256.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2383",
+      "horizon_td": 5,
+      "signal_close": 3590.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2383",
+      "horizon_td": 20,
+      "signal_close": 3590.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2383",
+      "horizon_td": 60,
+      "signal_close": 3590.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2383",
+      "horizon_td": 130,
+      "signal_close": 3590.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6274",
+      "horizon_td": 5,
+      "signal_close": 597.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6274",
+      "horizon_td": 20,
+      "signal_close": 597.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6274",
+      "horizon_td": 60,
+      "signal_close": 597.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6274",
+      "horizon_td": 130,
+      "signal_close": 597.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3189",
+      "horizon_td": 5,
+      "signal_close": 427.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3189",
+      "horizon_td": 20,
+      "signal_close": 427.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3189",
+      "horizon_td": 60,
+      "signal_close": 427.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3189",
+      "horizon_td": 130,
+      "signal_close": 427.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2368",
+      "horizon_td": 5,
+      "signal_close": 648.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2368",
+      "horizon_td": 20,
+      "signal_close": 648.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2368",
+      "horizon_td": 60,
+      "signal_close": 648.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2368",
+      "horizon_td": 130,
+      "signal_close": 648.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2345",
+      "horizon_td": 5,
+      "signal_close": 1535.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2345",
+      "horizon_td": 20,
+      "signal_close": 1535.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2345",
+      "horizon_td": 60,
+      "signal_close": 1535.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2345",
+      "horizon_td": 130,
+      "signal_close": 1535.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3363",
+      "horizon_td": 5,
+      "signal_close": 243.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3363",
+      "horizon_td": 20,
+      "signal_close": 243.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3363",
+      "horizon_td": 60,
+      "signal_close": 243.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3363",
+      "horizon_td": 130,
+      "signal_close": 243.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "4979",
+      "horizon_td": 5,
+      "signal_close": 297.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "4979",
+      "horizon_td": 20,
+      "signal_close": 297.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "4979",
+      "horizon_td": 60,
+      "signal_close": 297.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "4979",
+      "horizon_td": 130,
+      "signal_close": 297.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6442",
+      "horizon_td": 5,
+      "signal_close": 898.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6442",
+      "horizon_td": 20,
+      "signal_close": 898.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6442",
+      "horizon_td": 60,
+      "signal_close": 898.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6442",
+      "horizon_td": 130,
+      "signal_close": 898.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3163",
+      "horizon_td": 5,
+      "signal_close": 379.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3163",
+      "horizon_td": 20,
+      "signal_close": 379.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3163",
+      "horizon_td": 60,
+      "signal_close": 379.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3163",
+      "horizon_td": 130,
+      "signal_close": 379.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2301",
+      "horizon_td": 5,
+      "signal_close": 196.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2301",
+      "horizon_td": 20,
+      "signal_close": 196.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2301",
+      "horizon_td": 60,
+      "signal_close": 196.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2301",
+      "horizon_td": 130,
+      "signal_close": 196.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6282",
+      "horizon_td": 5,
+      "signal_close": 32.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6282",
+      "horizon_td": 20,
+      "signal_close": 32.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6282",
+      "horizon_td": 60,
+      "signal_close": 32.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6282",
+      "horizon_td": 130,
+      "signal_close": 32.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6412",
+      "horizon_td": 5,
+      "signal_close": 50.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6412",
+      "horizon_td": 20,
+      "signal_close": 50.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6412",
+      "horizon_td": 60,
+      "signal_close": 50.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6412",
+      "horizon_td": 130,
+      "signal_close": 50.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6781",
+      "horizon_td": 5,
+      "signal_close": 602.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6781",
+      "horizon_td": 20,
+      "signal_close": 602.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6781",
+      "horizon_td": 60,
+      "signal_close": 602.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6781",
+      "horizon_td": 130,
+      "signal_close": 602.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2492",
+      "horizon_td": 5,
+      "signal_close": 213.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2492",
+      "horizon_td": 20,
+      "signal_close": 213.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2492",
+      "horizon_td": 60,
+      "signal_close": 213.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2492",
+      "horizon_td": 130,
+      "signal_close": 213.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3357",
+      "horizon_td": 5,
+      "signal_close": 152.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3357",
+      "horizon_td": 20,
+      "signal_close": 152.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3357",
+      "horizon_td": 60,
+      "signal_close": 152.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3357",
+      "horizon_td": 130,
+      "signal_close": 152.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3653",
+      "horizon_td": 5,
+      "signal_close": 4720.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3653",
+      "horizon_td": 20,
+      "signal_close": 4720.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3653",
+      "horizon_td": 60,
+      "signal_close": 4720.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3653",
+      "horizon_td": 130,
+      "signal_close": 4720.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3017",
+      "horizon_td": 5,
+      "signal_close": 2285.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3017",
+      "horizon_td": 20,
+      "signal_close": 2285.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3017",
+      "horizon_td": 60,
+      "signal_close": 2285.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3017",
+      "horizon_td": 130,
+      "signal_close": 2285.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3324",
+      "horizon_td": 5,
+      "signal_close": 816.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3324",
+      "horizon_td": 20,
+      "signal_close": 816.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3324",
+      "horizon_td": 60,
+      "signal_close": 816.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3324",
+      "horizon_td": 130,
+      "signal_close": 816.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6230",
+      "horizon_td": 5,
+      "signal_close": 77.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6230",
+      "horizon_td": 20,
+      "signal_close": 77.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6230",
+      "horizon_td": 60,
+      "signal_close": 77.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6230",
+      "horizon_td": 130,
+      "signal_close": 77.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3338",
+      "horizon_td": 5,
+      "signal_close": 37.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3338",
+      "horizon_td": 20,
+      "signal_close": 37.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3338",
+      "horizon_td": 60,
+      "signal_close": 37.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3338",
+      "horizon_td": 130,
+      "signal_close": 37.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2382",
+      "horizon_td": 5,
+      "signal_close": 261.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2382",
+      "horizon_td": 20,
+      "signal_close": 261.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2382",
+      "horizon_td": 60,
+      "signal_close": 261.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2382",
+      "horizon_td": 130,
+      "signal_close": 261.5,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3231",
+      "horizon_td": 5,
+      "signal_close": 149.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3231",
+      "horizon_td": 20,
+      "signal_close": 149.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3231",
+      "horizon_td": 60,
+      "signal_close": 149.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3231",
+      "horizon_td": 130,
+      "signal_close": 149.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6669",
+      "horizon_td": 5,
+      "signal_close": 1400.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6669",
+      "horizon_td": 20,
+      "signal_close": 1400.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6669",
+      "horizon_td": 60,
+      "signal_close": 1400.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6669",
+      "horizon_td": 130,
+      "signal_close": 1400.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2317",
+      "horizon_td": 5,
+      "signal_close": 206.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2317",
+      "horizon_td": 20,
+      "signal_close": 206.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2317",
+      "horizon_td": 60,
+      "signal_close": 206.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2317",
+      "horizon_td": 130,
+      "signal_close": 206.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2356",
+      "horizon_td": 5,
+      "signal_close": 39.95,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2356",
+      "horizon_td": 20,
+      "signal_close": 39.95,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2356",
+      "horizon_td": 60,
+      "signal_close": 39.95,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2356",
+      "horizon_td": 130,
+      "signal_close": 39.95,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3711",
+      "horizon_td": 5,
+      "signal_close": 490.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3711",
+      "horizon_td": 20,
+      "signal_close": 490.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3711",
+      "horizon_td": 60,
+      "signal_close": 490.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3711",
+      "horizon_td": 130,
+      "signal_close": 490.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2308",
+      "horizon_td": 5,
+      "signal_close": 955.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2308",
+      "horizon_td": 20,
+      "signal_close": 955.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2308",
+      "horizon_td": 60,
+      "signal_close": 955.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2308",
+      "horizon_td": 130,
+      "signal_close": 955.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2379",
+      "horizon_td": 5,
+      "signal_close": 643.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2379",
+      "horizon_td": 20,
+      "signal_close": 643.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2379",
+      "horizon_td": 60,
+      "signal_close": 643.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "2379",
+      "horizon_td": 130,
+      "signal_close": 643.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3532",
+      "horizon_td": 5,
+      "signal_close": 171.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3532",
+      "horizon_td": 20,
+      "signal_close": 171.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3532",
+      "horizon_td": 60,
+      "signal_close": 171.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3532",
+      "horizon_td": 130,
+      "signal_close": 171.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6182",
+      "horizon_td": 5,
+      "signal_close": 59.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6182",
+      "horizon_td": 20,
+      "signal_close": 59.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6182",
+      "horizon_td": 60,
+      "signal_close": 59.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "6182",
+      "horizon_td": 130,
+      "signal_close": 59.1,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "1560",
+      "horizon_td": 5,
+      "signal_close": 634.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "1560",
+      "horizon_td": 20,
+      "signal_close": 634.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "1560",
+      "horizon_td": 60,
+      "signal_close": 634.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "1560",
+      "horizon_td": 130,
+      "signal_close": 634.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3131",
+      "horizon_td": 5,
+      "signal_close": 1320.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3131",
+      "horizon_td": 20,
+      "signal_close": 1320.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3131",
+      "horizon_td": 60,
+      "signal_close": 1320.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
+    },
+    {
+      "snapshot_date": "2026-12-11",
+      "ticker": "3131",
+      "horizon_td": 130,
+      "signal_close": 1320.0,
+      "exit_date": null,
+      "exit_close": null,
+      "forward_return": null,
+      "status": "PENDING"
     }
   ],
   "ready_count": 730,
-  "pending_count": 1054,
+  "pending_count": 1270,
   "future_data_violation_count": 0,
   "formal_model_changed": false,
   "trade_decision_changed": false,

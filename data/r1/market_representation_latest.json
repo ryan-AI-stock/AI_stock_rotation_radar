@@ -2,42 +2,42 @@
   "model": "R1",
   "version": "r1-market-representation-v0.1",
   "status": "challenger_draft",
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "requested_ticker_count": 52,
   "actual_ticker_count": 52,
   "rows": [
     {
       "ticker": "1560",
       "theme_id": "critical_materials",
-      "date": "2026-12-04",
-      "official_close": 739.0,
+      "date": "2026-12-11",
+      "official_close": 634.0,
       "issued_shares": 149617480.0,
-      "market_cap_twd": 110567317720.0,
-      "average_turnover_20td_twd": 1624909079.7,
-      "foreign_ownership_pct": 32.08,
+      "market_cap_twd": 94857482320.0,
+      "average_turnover_20td_twd": 1471093194.35,
+      "foreign_ownership_pct": 31.66,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 75.0,
-        "average_turnover_20td": 50.0,
+        "average_turnover_20td": 75.0,
         "foreign_ownership": 50.0
       },
-      "market_representation": 62.5
+      "market_representation": 70.0
     },
     {
       "ticker": "2301",
       "theme_id": "power_delivery",
-      "date": "2026-12-04",
-      "official_close": 218.0,
+      "date": "2026-12-11",
+      "official_close": 196.5,
       "issued_shares": 2276107763.0,
-      "market_cap_twd": 496191492334.0,
-      "average_turnover_20td_twd": 3924019004.85,
-      "foreign_ownership_pct": 40.53,
+      "market_cap_twd": 447255175429.5,
+      "average_turnover_20td_twd": 3605011702.65,
+      "foreign_ownership_pct": 40.45,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -51,14 +51,14 @@
     {
       "ticker": "2303",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 91.5,
+      "date": "2026-12-11",
+      "official_close": 83.4,
       "issued_shares": 12569520480.0,
-      "market_cap_twd": 1150111123920.0,
-      "average_turnover_20td_twd": 13383477036.25,
-      "foreign_ownership_pct": 38.09,
+      "market_cap_twd": 1048298008032.0001,
+      "average_turnover_20td_twd": 11523798607.35,
+      "foreign_ownership_pct": 38.18,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -72,14 +72,14 @@
     {
       "ticker": "2308",
       "theme_id": "power_delivery",
-      "date": "2026-12-04",
-      "official_close": 1200.0,
+      "date": "2026-12-11",
+      "official_close": 955.0,
       "issued_shares": 2597543329.0,
-      "market_cap_twd": 3117051994800.0,
-      "average_turnover_20td_twd": 23261712788.0,
-      "foreign_ownership_pct": 58.08,
+      "market_cap_twd": 2480653879195.0,
+      "average_turnover_20td_twd": 21750468642.85,
+      "foreign_ownership_pct": 58.03,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -93,14 +93,14 @@
     {
       "ticker": "2317",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 223.0,
+      "date": "2026-12-11",
+      "official_close": 206.0,
       "issued_shares": 14028648626.0,
-      "market_cap_twd": 3128388643598.0,
-      "average_turnover_20td_twd": 10770227688.75,
-      "foreign_ownership_pct": 39.57,
+      "market_cap_twd": 2889901616956.0,
+      "average_turnover_20td_twd": 10043246282.2,
+      "foreign_ownership_pct": 39.51,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -114,14 +114,14 @@
     {
       "ticker": "2327",
       "theme_id": "passive_components",
-      "date": "2026-12-04",
-      "official_close": 384.0,
+      "date": "2026-12-11",
+      "official_close": 331.0,
       "issued_shares": 2063128462.0,
-      "market_cap_twd": 792241329408.0,
-      "average_turnover_20td_twd": 16806867801.1,
-      "foreign_ownership_pct": 41.72,
+      "market_cap_twd": 682895520922.0,
+      "average_turnover_20td_twd": 15276975922.6,
+      "foreign_ownership_pct": 41.49,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -135,14 +135,14 @@
     {
       "ticker": "2330",
       "theme_id": "compute_foundry",
-      "date": "2026-12-04",
-      "official_close": 2260.0,
+      "date": "2026-12-11",
+      "official_close": 2010.0,
       "issued_shares": 25932364970.0,
-      "market_cap_twd": 58607144832200.0,
-      "average_turnover_20td_twd": 102994102402.1,
-      "foreign_ownership_pct": 67.56,
+      "market_cap_twd": 52124053589700.0,
+      "average_turnover_20td_twd": 100236723121.2,
+      "foreign_ownership_pct": 67.45,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -156,14 +156,14 @@
     {
       "ticker": "2337",
       "theme_id": "memory_storage",
-      "date": "2026-12-04",
-      "official_close": 71.8,
+      "date": "2026-12-11",
+      "official_close": 61.4,
       "issued_shares": 1981308820.0,
-      "market_cap_twd": 142257973276.0,
-      "average_turnover_20td_twd": 3223185288.4,
-      "foreign_ownership_pct": 19.19,
+      "market_cap_twd": 121652361548.0,
+      "average_turnover_20td_twd": 2769318766.75,
+      "foreign_ownership_pct": 19.07,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -177,14 +177,14 @@
     {
       "ticker": "2344",
       "theme_id": "memory_storage",
-      "date": "2026-12-04",
-      "official_close": 118.0,
+      "date": "2026-12-11",
+      "official_close": 101.0,
       "issued_shares": 4720490802.0,
-      "market_cap_twd": 557017914636.0,
-      "average_turnover_20td_twd": 7993211714.9,
-      "foreign_ownership_pct": 18.75,
+      "market_cap_twd": 476769571002.0,
+      "average_turnover_20td_twd": 7550728777.35,
+      "foreign_ownership_pct": 18.63,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -198,14 +198,14 @@
     {
       "ticker": "2345",
       "theme_id": "network_optics",
-      "date": "2026-12-04",
-      "official_close": 1565.0,
+      "date": "2026-12-11",
+      "official_close": 1535.0,
       "issued_shares": 561117897.0,
-      "market_cap_twd": 878149508805.0,
-      "average_turnover_20td_twd": 8776690765.5,
-      "foreign_ownership_pct": 54.41,
+      "market_cap_twd": 861315971895.0,
+      "average_turnover_20td_twd": 9682777104.55,
+      "foreign_ownership_pct": 53.56,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -219,14 +219,14 @@
     {
       "ticker": "2356",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 41.85,
+      "date": "2026-12-11",
+      "official_close": 39.95,
       "issued_shares": 3587475066.0,
-      "market_cap_twd": 150135831512.1,
-      "average_turnover_20td_twd": 1046309135.85,
-      "foreign_ownership_pct": 18.53,
+      "market_cap_twd": 143319628886.7,
+      "average_turnover_20td_twd": 852916837.45,
+      "foreign_ownership_pct": 18.2,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -240,14 +240,14 @@
     {
       "ticker": "2368",
       "theme_id": "pcb_substrate",
-      "date": "2026-12-04",
-      "official_close": 868.0,
+      "date": "2026-12-11",
+      "official_close": 648.0,
       "issued_shares": 532451280.0,
-      "market_cap_twd": 462167711040.0,
-      "average_turnover_20td_twd": 11166584745.15,
-      "foreign_ownership_pct": 17.3,
+      "market_cap_twd": 345028429440.0,
+      "average_turnover_20td_twd": 10432814273.7,
+      "foreign_ownership_pct": 18.89,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -261,14 +261,14 @@
     {
       "ticker": "2376",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 258.5,
+      "date": "2026-12-11",
+      "official_close": 226.0,
       "issued_shares": 719888886.0,
-      "market_cap_twd": 186091277031.0,
-      "average_turnover_20td_twd": 2463518053.35,
-      "foreign_ownership_pct": 25.8,
+      "market_cap_twd": 162694888236.0,
+      "average_turnover_20td_twd": 2224991420.35,
+      "foreign_ownership_pct": 26.54,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -282,14 +282,14 @@
     {
       "ticker": "2379",
       "theme_id": "network_optics",
-      "date": "2026-12-04",
-      "official_close": 696.0,
+      "date": "2026-12-11",
+      "official_close": 643.0,
       "issued_shares": 515512641.0,
-      "market_cap_twd": 358796798136.0,
-      "average_turnover_20td_twd": 2720880688.65,
+      "market_cap_twd": 331474628163.0,
+      "average_turnover_20td_twd": 2756331192.6,
       "foreign_ownership_pct": 49.42,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -303,14 +303,14 @@
     {
       "ticker": "2382",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 270.0,
+      "date": "2026-12-11",
+      "official_close": 261.5,
       "issued_shares": 4107627432.0,
-      "market_cap_twd": 1109059406640.0,
-      "average_turnover_20td_twd": 4450016328.4,
-      "foreign_ownership_pct": 21.88,
+      "market_cap_twd": 1074144573468.0,
+      "average_turnover_20td_twd": 3608555265.3,
+      "foreign_ownership_pct": 21.96,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -324,14 +324,14 @@
     {
       "ticker": "2383",
       "theme_id": "pcb_substrate",
-      "date": "2026-12-04",
-      "official_close": 4470.0,
+      "date": "2026-12-11",
+      "official_close": 3590.0,
       "issued_shares": 358321114.0,
-      "market_cap_twd": 1601695379580.0,
-      "average_turnover_20td_twd": 21409662276.0,
-      "foreign_ownership_pct": 39.01,
+      "market_cap_twd": 1286372799260.0,
+      "average_turnover_20td_twd": 20395057456.75,
+      "foreign_ownership_pct": 38.56,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -345,14 +345,14 @@
     {
       "ticker": "2408",
       "theme_id": "memory_storage",
-      "date": "2026-12-04",
-      "official_close": 358.5,
+      "date": "2026-12-11",
+      "official_close": 303.0,
       "issued_shares": 3098627894.0,
-      "market_cap_twd": 1110858099999.0,
-      "average_turnover_20td_twd": 16132201490.9,
-      "foreign_ownership_pct": 15.97,
+      "market_cap_twd": 938884251882.0,
+      "average_turnover_20td_twd": 13963570280.65,
+      "foreign_ownership_pct": 15.98,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -366,14 +366,14 @@
     {
       "ticker": "2449",
       "theme_id": "advanced_packaging",
-      "date": "2026-12-04",
-      "official_close": 201.0,
+      "date": "2026-12-11",
+      "official_close": 163.5,
       "issued_shares": 1283882318.0,
-      "market_cap_twd": 258060345918.0,
-      "average_turnover_20td_twd": 6109170183.3,
+      "market_cap_twd": 209914758993.0,
+      "average_turnover_20td_twd": 5194709177.05,
       "foreign_ownership_pct": 20.86,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -387,35 +387,35 @@
     {
       "ticker": "2454",
       "theme_id": "compute_foundry",
-      "date": "2026-12-04",
-      "official_close": 3850.0,
+      "date": "2026-12-11",
+      "official_close": 3485.0,
       "issued_shares": 1604923907.0,
-      "market_cap_twd": 6178957041950.0,
-      "average_turnover_20td_twd": 54275693663.8,
-      "foreign_ownership_pct": 51.44,
+      "market_cap_twd": 5593159815895.0,
+      "average_turnover_20td_twd": 48743125523.7,
+      "foreign_ownership_pct": 51.31,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 75.0,
         "average_turnover_20td": 75.0,
-        "foreign_ownership": 50.0
+        "foreign_ownership": 75.0
       },
-      "market_representation": 70.0
+      "market_representation": 75.0
     },
     {
       "ticker": "2492",
       "theme_id": "passive_components",
-      "date": "2026-12-04",
-      "official_close": 261.0,
+      "date": "2026-12-11",
+      "official_close": 213.0,
       "issued_shares": 485204774.0,
-      "market_cap_twd": 126638446014.0,
-      "average_turnover_20td_twd": 5491367764.6,
-      "foreign_ownership_pct": 11.77,
+      "market_cap_twd": 103348616862.0,
+      "average_turnover_20td_twd": 4165569818.85,
+      "foreign_ownership_pct": 11.25,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -429,35 +429,35 @@
     {
       "ticker": "3017",
       "theme_id": "thermal_management",
-      "date": "2026-12-04",
-      "official_close": 2855.0,
+      "date": "2026-12-11",
+      "official_close": 2285.0,
       "issued_shares": 392543007.0,
-      "market_cap_twd": 1120710284985.0,
-      "average_turnover_20td_twd": 11183119506.15,
-      "foreign_ownership_pct": 50.27,
+      "market_cap_twd": 896960770995.0,
+      "average_turnover_20td_twd": 10315517333.9,
+      "foreign_ownership_pct": 50.19,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 100.0,
-        "average_turnover_20td": 75.0,
+        "average_turnover_20td": 100.0,
         "foreign_ownership": 75.0
       },
-      "market_representation": 87.5
+      "market_representation": 95.0
     },
     {
       "ticker": "3035",
       "theme_id": "compute_foundry",
-      "date": "2026-12-04",
-      "official_close": 186.5,
+      "date": "2026-12-11",
+      "official_close": 170.5,
       "issued_shares": 260550313.0,
-      "market_cap_twd": 48592633374.5,
-      "average_turnover_20td_twd": 1741547475.3,
-      "foreign_ownership_pct": 17.6,
+      "market_cap_twd": 44423828366.5,
+      "average_turnover_20td_twd": 1746919998.2,
+      "foreign_ownership_pct": 17.4,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -471,14 +471,14 @@
     {
       "ticker": "3037",
       "theme_id": "pcb_substrate",
-      "date": "2026-12-04",
-      "official_close": 788.0,
+      "date": "2026-12-11",
+      "official_close": 604.0,
       "issued_shares": 1643873216.0,
-      "market_cap_twd": 1295372094208.0,
-      "average_turnover_20td_twd": 22768843683.5,
-      "foreign_ownership_pct": 38.64,
+      "market_cap_twd": 992899422464.0,
+      "average_turnover_20td_twd": 20406908343.15,
+      "foreign_ownership_pct": 38.44,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -492,14 +492,14 @@
     {
       "ticker": "3081",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 1670.0,
+      "date": "2026-12-11",
+      "official_close": 1525.0,
       "issued_shares": 101869004.0,
-      "market_cap_twd": 170121236680.0,
-      "average_turnover_20td_twd": 5128312918.75,
-      "foreign_ownership_pct": 23.87,
+      "market_cap_twd": 155350231100.0,
+      "average_turnover_20td_twd": 4926595452.75,
+      "foreign_ownership_pct": 23.37,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -513,14 +513,14 @@
     {
       "ticker": "3131",
       "theme_id": "critical_materials",
-      "date": "2026-12-04",
-      "official_close": 1625.0,
+      "date": "2026-12-11",
+      "official_close": 1320.0,
       "issued_shares": 29589484.0,
-      "market_cap_twd": 48082911500.0,
-      "average_turnover_20td_twd": 460846846.0,
-      "foreign_ownership_pct": 34.67,
+      "market_cap_twd": 39058118880.0,
+      "average_turnover_20td_twd": 427796811.25,
+      "foreign_ownership_pct": 35.22,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -534,14 +534,14 @@
     {
       "ticker": "3163",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 415.5,
+      "date": "2026-12-11",
+      "official_close": 379.5,
       "issued_shares": 94635370.0,
-      "market_cap_twd": 39320996235.0,
-      "average_turnover_20td_twd": 1542763520.7,
-      "foreign_ownership_pct": 15.59,
+      "market_cap_twd": 35914122915.0,
+      "average_turnover_20td_twd": 1807088431.6,
+      "foreign_ownership_pct": 15.7,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -555,14 +555,14 @@
     {
       "ticker": "3189",
       "theme_id": "pcb_substrate",
-      "date": "2026-12-04",
-      "official_close": 577.0,
+      "date": "2026-12-11",
+      "official_close": 427.5,
       "issued_shares": 526900160.0,
-      "market_cap_twd": 304021392320.0,
-      "average_turnover_20td_twd": 15586933872.0,
-      "foreign_ownership_pct": 16.36,
+      "market_cap_twd": 225249818400.0,
+      "average_turnover_20td_twd": 14460806103.05,
+      "foreign_ownership_pct": 16.44,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -576,14 +576,14 @@
     {
       "ticker": "3231",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 164.0,
+      "date": "2026-12-11",
+      "official_close": 149.0,
       "issued_shares": 3429842250.0,
-      "market_cap_twd": 562494129000.0,
-      "average_turnover_20td_twd": 4726679743.95,
-      "foreign_ownership_pct": 33.76,
+      "market_cap_twd": 511046495250.0,
+      "average_turnover_20td_twd": 4184773907.65,
+      "foreign_ownership_pct": 33.6,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -597,14 +597,14 @@
     {
       "ticker": "3260",
       "theme_id": "memory_storage",
-      "date": "2026-12-04",
-      "official_close": 276.5,
+      "date": "2026-12-11",
+      "official_close": 256.5,
       "issued_shares": 356463418.0,
-      "market_cap_twd": 98562135077.0,
-      "average_turnover_20td_twd": 2063121805.0,
-      "foreign_ownership_pct": 14.27,
+      "market_cap_twd": 91432866717.0,
+      "average_turnover_20td_twd": 1816386954.7,
+      "foreign_ownership_pct": 14.57,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -618,14 +618,14 @@
     {
       "ticker": "3324",
       "theme_id": "thermal_management",
-      "date": "2026-12-04",
-      "official_close": 920.0,
+      "date": "2026-12-11",
+      "official_close": 816.0,
       "issued_shares": 93076837.0,
-      "market_cap_twd": 85630690040.0,
-      "average_turnover_20td_twd": 5098328555.1,
-      "foreign_ownership_pct": 43.82,
+      "market_cap_twd": 75950698992.0,
+      "average_turnover_20td_twd": 4071013250.55,
+      "foreign_ownership_pct": 44.38,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -639,14 +639,14 @@
     {
       "ticker": "3338",
       "theme_id": "thermal_management",
-      "date": "2026-12-04",
-      "official_close": 45.35,
+      "date": "2026-12-11",
+      "official_close": 37.5,
       "issued_shares": 87908141.0,
-      "market_cap_twd": 3986634194.35,
-      "average_turnover_20td_twd": 16576626.35,
-      "foreign_ownership_pct": 4.63,
+      "market_cap_twd": 3296555287.5,
+      "average_turnover_20td_twd": 15012173.15,
+      "foreign_ownership_pct": 4.47,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -660,14 +660,14 @@
     {
       "ticker": "3357",
       "theme_id": "passive_components",
-      "date": "2026-12-04",
-      "official_close": 164.5,
+      "date": "2026-12-11",
+      "official_close": 152.5,
       "issued_shares": 114936971.0,
-      "market_cap_twd": 18907131729.5,
-      "average_turnover_20td_twd": 152415380.95,
-      "foreign_ownership_pct": 24.52,
+      "market_cap_twd": 17527888077.5,
+      "average_turnover_20td_twd": 132234718.35,
+      "foreign_ownership_pct": 24.71,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -681,14 +681,14 @@
     {
       "ticker": "3363",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 303.0,
+      "date": "2026-12-11",
+      "official_close": 243.5,
       "issued_shares": 113640567.0,
-      "market_cap_twd": 34433091801.0,
-      "average_turnover_20td_twd": 1008471779.35,
-      "foreign_ownership_pct": 26.96,
+      "market_cap_twd": 27671478064.5,
+      "average_turnover_20td_twd": 693578402.6,
+      "foreign_ownership_pct": 27.83,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -702,35 +702,35 @@
     {
       "ticker": "3443",
       "theme_id": "compute_foundry",
-      "date": "2026-12-04",
-      "official_close": 6730.0,
+      "date": "2026-12-11",
+      "official_close": 5915.0,
       "issued_shares": 134011911.0,
-      "market_cap_twd": 901900161030.0,
-      "average_turnover_20td_twd": 18339100925.0,
-      "foreign_ownership_pct": 26.9,
+      "market_cap_twd": 792680453565.0,
+      "average_turnover_20td_twd": 15487536167.5,
+      "foreign_ownership_pct": 26.88,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 50.0,
-        "average_turnover_20td": 50.0,
+        "average_turnover_20td": 25.0,
         "foreign_ownership": 25.0
       },
-      "market_representation": 45.0
+      "market_representation": 37.5
     },
     {
       "ticker": "3532",
       "theme_id": "critical_materials",
-      "date": "2026-12-04",
-      "official_close": 205.0,
+      "date": "2026-12-11",
+      "official_close": 171.0,
       "issued_shares": 387848300.0,
-      "market_cap_twd": 79508901500.0,
-      "average_turnover_20td_twd": 616236447.7,
-      "foreign_ownership_pct": 45.31,
+      "market_cap_twd": 66322059300.0,
+      "average_turnover_20td_twd": 630729155.35,
+      "foreign_ownership_pct": 45.46,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -744,14 +744,14 @@
     {
       "ticker": "3583",
       "theme_id": "advanced_packaging",
-      "date": "2026-12-04",
-      "official_close": 467.0,
+      "date": "2026-12-11",
+      "official_close": 379.0,
       "issued_shares": 80346080.0,
-      "market_cap_twd": 37521619360.0,
-      "average_turnover_20td_twd": 354623493.45,
-      "foreign_ownership_pct": 20.26,
+      "market_cap_twd": 30451164320.0,
+      "average_turnover_20td_twd": 321085985.35,
+      "foreign_ownership_pct": 19.55,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -765,56 +765,56 @@
     {
       "ticker": "3653",
       "theme_id": "thermal_management",
-      "date": "2026-12-04",
-      "official_close": 5100.0,
+      "date": "2026-12-11",
+      "official_close": 4720.0,
       "issued_shares": 147203558.0,
-      "market_cap_twd": 750738145800.0,
-      "average_turnover_20td_twd": 11212779973.75,
-      "foreign_ownership_pct": 23.23,
+      "market_cap_twd": 694800793760.0,
+      "average_turnover_20td_twd": 7413645925.0,
+      "foreign_ownership_pct": 23.19,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 75.0,
-        "average_turnover_20td": 100.0,
+        "average_turnover_20td": 75.0,
         "foreign_ownership": 25.0
       },
-      "market_representation": 72.5
+      "market_representation": 65.0
     },
     {
       "ticker": "3661",
       "theme_id": "compute_foundry",
-      "date": "2026-12-04",
-      "official_close": 4220.0,
+      "date": "2026-12-11",
+      "official_close": 3765.0,
       "issued_shares": 86383514.0,
-      "market_cap_twd": 364538429080.0,
-      "average_turnover_20td_twd": 15350304825.25,
-      "foreign_ownership_pct": 51.89,
+      "market_cap_twd": 325233930210.0,
+      "average_turnover_20td_twd": 15548925758.75,
+      "foreign_ownership_pct": 51.07,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 25.0,
-        "average_turnover_20td": 25.0,
-        "foreign_ownership": 75.0
+        "average_turnover_20td": 50.0,
+        "foreign_ownership": 50.0
       },
-      "market_representation": 35.0
+      "market_representation": 37.5
     },
     {
       "ticker": "3711",
       "theme_id": "advanced_packaging",
-      "date": "2026-12-04",
-      "official_close": 579.0,
+      "date": "2026-12-11",
+      "official_close": 490.0,
       "issued_shares": 4488089243.0,
-      "market_cap_twd": 2598603671697.0,
-      "average_turnover_20td_twd": 14564206256.3,
-      "foreign_ownership_pct": 74.28,
+      "market_cap_twd": 2199163729070.0,
+      "average_turnover_20td_twd": 12698347094.1,
+      "foreign_ownership_pct": 74.18,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -828,56 +828,56 @@
     {
       "ticker": "4979",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 338.5,
+      "date": "2026-12-11",
+      "official_close": 297.0,
       "issued_shares": 143207131.0,
-      "market_cap_twd": 48475613843.5,
-      "average_turnover_20td_twd": 2263411680.45,
-      "foreign_ownership_pct": 26.36,
+      "market_cap_twd": 42532517907.0,
+      "average_turnover_20td_twd": 2575293620.6,
+      "foreign_ownership_pct": 24.09,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 40.0,
-        "average_turnover_20td": 40.0,
+        "average_turnover_20td": 60.0,
         "foreign_ownership": 40.0
       },
-      "market_representation": 40.0
+      "market_representation": 46.0
     },
     {
       "ticker": "6182",
       "theme_id": "critical_materials",
-      "date": "2026-12-04",
-      "official_close": 69.8,
+      "date": "2026-12-11",
+      "official_close": 59.1,
       "issued_shares": 593601315.0,
-      "market_cap_twd": 41433371787.0,
-      "average_turnover_20td_twd": 1723130657.3,
-      "foreign_ownership_pct": 25.69,
+      "market_cap_twd": 35081837716.5,
+      "average_turnover_20td_twd": 1349473169.85,
+      "foreign_ownership_pct": 25.36,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 0.0,
-        "average_turnover_20td": 75.0,
+        "average_turnover_20td": 50.0,
         "foreign_ownership": 0.0
       },
-      "market_representation": 22.5
+      "market_representation": 15.0
     },
     {
       "ticker": "6187",
       "theme_id": "advanced_packaging",
-      "date": "2026-12-04",
-      "official_close": 810.0,
+      "date": "2026-12-11",
+      "official_close": 709.0,
       "issued_shares": 98193024.0,
-      "market_cap_twd": 79536349440.0,
-      "average_turnover_20td_twd": 2092458365.2,
-      "foreign_ownership_pct": 36.95,
+      "market_cap_twd": 69618854016.0,
+      "average_turnover_20td_twd": 1831451802.05,
+      "foreign_ownership_pct": 36.97,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -891,14 +891,14 @@
     {
       "ticker": "6223",
       "theme_id": "advanced_packaging",
-      "date": "2026-12-04",
-      "official_close": 4955.0,
+      "date": "2026-12-11",
+      "official_close": 3980.0,
       "issued_shares": 97981309.0,
-      "market_cap_twd": 485497386095.0,
-      "average_turnover_20td_twd": 5199828612.5,
-      "foreign_ownership_pct": 29.48,
+      "market_cap_twd": 389965609820.0,
+      "average_turnover_20td_twd": 4408340110.5,
+      "foreign_ownership_pct": 29.24,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -912,14 +912,14 @@
     {
       "ticker": "6230",
       "theme_id": "thermal_management",
-      "date": "2026-12-04",
-      "official_close": 82.6,
+      "date": "2026-12-11",
+      "official_close": 77.1,
       "issued_shares": 86343396.0,
-      "market_cap_twd": 7131964509.599999,
-      "average_turnover_20td_twd": 3416520.05,
-      "foreign_ownership_pct": 87.19,
+      "market_cap_twd": 6657075831.599999,
+      "average_turnover_20td_twd": 2691297.6,
+      "foreign_ownership_pct": 87.33,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -933,14 +933,14 @@
     {
       "ticker": "6274",
       "theme_id": "pcb_substrate",
-      "date": "2026-12-04",
-      "official_close": 828.0,
+      "date": "2026-12-11",
+      "official_close": 597.0,
       "issued_shares": 288813387.0,
-      "market_cap_twd": 239137484436.0,
-      "average_turnover_20td_twd": 14143875035.7,
-      "foreign_ownership_pct": 32.77,
+      "market_cap_twd": 172421592039.0,
+      "average_turnover_20td_twd": 12322515349.85,
+      "foreign_ownership_pct": 34.56,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -954,14 +954,14 @@
     {
       "ticker": "6282",
       "theme_id": "power_delivery",
-      "date": "2026-12-04",
-      "official_close": 35.9,
+      "date": "2026-12-11",
+      "official_close": 32.5,
       "issued_shares": 856031294.0,
-      "market_cap_twd": 30731523454.6,
-      "average_turnover_20td_twd": 236532209.3,
-      "foreign_ownership_pct": 8.57,
+      "market_cap_twd": 27821017055.0,
+      "average_turnover_20td_twd": 231839701.2,
+      "foreign_ownership_pct": 8.52,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -975,14 +975,14 @@
     {
       "ticker": "6412",
       "theme_id": "power_delivery",
-      "date": "2026-12-04",
-      "official_close": 56.6,
+      "date": "2026-12-11",
+      "official_close": 50.1,
       "issued_shares": 400769126.0,
-      "market_cap_twd": 22683532531.600002,
-      "average_turnover_20td_twd": 64041216.65,
-      "foreign_ownership_pct": 4.8,
+      "market_cap_twd": 20078533212.600002,
+      "average_turnover_20td_twd": 66105499.9,
+      "foreign_ownership_pct": 4.75,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -996,35 +996,35 @@
     {
       "ticker": "6442",
       "theme_id": "silicon_photonics_cpo",
-      "date": "2026-12-04",
-      "official_close": 1115.0,
+      "date": "2026-12-11",
+      "official_close": 898.0,
       "issued_shares": 81862552.0,
-      "market_cap_twd": 91276745480.0,
-      "average_turnover_20td_twd": 2591071749.15,
-      "foreign_ownership_pct": 31.19,
+      "market_cap_twd": 73512571696.0,
+      "average_turnover_20td_twd": 2277379363.65,
+      "foreign_ownership_pct": 31.56,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
       "subscores": {
         "market_cap": 60.0,
-        "average_turnover_20td": 60.0,
+        "average_turnover_20td": 40.0,
         "foreign_ownership": 80.0
       },
-      "market_representation": 64.0
+      "market_representation": 58.0
     },
     {
       "ticker": "6488",
       "theme_id": "critical_materials",
-      "date": "2026-12-04",
-      "official_close": 578.0,
+      "date": "2026-12-11",
+      "official_close": 505.0,
       "issued_shares": 528113725.0,
-      "market_cap_twd": 305249733050.0,
-      "average_turnover_20td_twd": 5468361641.2,
-      "foreign_ownership_pct": 30.17,
+      "market_cap_twd": 266697431125.0,
+      "average_turnover_20td_twd": 4192905570.6,
+      "foreign_ownership_pct": 30.46,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -1038,14 +1038,14 @@
     {
       "ticker": "6669",
       "theme_id": "server_rack",
-      "date": "2026-12-04",
-      "official_close": 1550.0,
+      "date": "2026-12-11",
+      "official_close": 1400.0,
       "issued_shares": 560199772.0,
-      "market_cap_twd": 868309646600.0,
-      "average_turnover_20td_twd": 7149157543.25,
-      "foreign_ownership_pct": 27.2,
+      "market_cap_twd": 784279680800.0,
+      "average_turnover_20td_twd": 6903171149.0,
+      "foreign_ownership_pct": 27.85,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -1059,14 +1059,14 @@
     {
       "ticker": "6781",
       "theme_id": "power_delivery",
-      "date": "2026-12-04",
-      "official_close": 697.0,
+      "date": "2026-12-11",
+      "official_close": 602.0,
       "issued_shares": 85418780.0,
-      "market_cap_twd": 59536889660.0,
-      "average_turnover_20td_twd": 313814508.8,
-      "foreign_ownership_pct": 71.49,
+      "market_cap_twd": 51422105560.0,
+      "average_turnover_20td_twd": 285465055.45,
+      "foreign_ownership_pct": 71.93,
       "source_urls": [
-        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999"
+        "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -1080,14 +1080,14 @@
     {
       "ticker": "8299",
       "theme_id": "memory_storage",
-      "date": "2026-12-04",
-      "official_close": 1760.0,
+      "date": "2026-12-11",
+      "official_close": 1540.0,
       "issued_shares": 221085747.0,
-      "market_cap_twd": 389110914720.0,
-      "average_turnover_20td_twd": 7849093706.25,
-      "foreign_ownership_pct": 44.18,
+      "market_cap_twd": 340472050380.0,
+      "average_turnover_20td_twd": 7394502788.5,
+      "foreign_ownership_pct": 43.98,
       "source_urls": [
-        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json"
+        "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json"
       ],
       "status": "READY",
       "missing_fields": [],
@@ -1104,27 +1104,27 @@
     {
       "family": "foreign_ownership",
       "market": "TWSE",
-      "requested_date": "2026-12-04",
-      "actual_source_date": "2026-12-04",
+      "requested_date": "2026-12-11",
+      "actual_source_date": "2026-12-11",
       "status": "accepted",
       "row_count": 38,
       "http_status": 200,
-      "source_url": "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261204&selectType=ALLBUT0999",
-      "source_hash": "e6689c09c19599d069894df1a59c82af2f7e218eae2e914a8341ac191a84b169",
-      "retrieved_at_utc": "2026-12-05T19:20:47+00:00",
+      "source_url": "https://www.twse.com.tw/fund/MI_QFIIS?response=json&date=20261211&selectType=ALLBUT0999",
+      "source_hash": "9f87ac3d263915ef54029e2b0ee510e1c1d0c512dc55845dd8363f6240ad5deb",
+      "retrieved_at_utc": "2026-12-13T02:56:29+00:00",
       "error": ""
     },
     {
       "family": "foreign_ownership",
       "market": "TPEx",
-      "requested_date": "2026-12-04",
-      "actual_source_date": "2026-12-04",
+      "requested_date": "2026-12-11",
+      "actual_source_date": "2026-12-11",
       "status": "accepted",
       "row_count": 14,
       "http_status": 200,
-      "source_url": "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F04&response=json",
-      "source_hash": "366349412050aa7323ea30cc4d227ed6952bf81481be82c80229ac6d9967ae62",
-      "retrieved_at_utc": "2026-12-05T19:20:49+00:00",
+      "source_url": "https://www.tpex.org.tw/www/zh-tw/insti/qfii?date=2026%2F12%2F11&response=json",
+      "source_hash": "dea3b2e05d31f1eb580b9e26d0724d79fb13fddd4d02c4c2eed861cc6fe833b5",
+      "retrieved_at_utc": "2026-12-13T02:56:31+00:00",
       "error": ""
     }
   ],
