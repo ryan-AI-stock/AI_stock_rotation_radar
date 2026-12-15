@@ -1,6 +1,11 @@
 name: Audit active stock publications
 on:
   workflow_dispatch:
+    inputs:
+      recovery_probe:
+        description: Return a receipt for stale outputs so the guard can repair them
+        type: boolean
+        default: false
 concurrency:
   group: audit-stock-publications
   cancel-in-progress: false
@@ -18,6 +23,7 @@ jobs:
       - run: pip install '.[test]' pypdf
       - name: Read three PDF dates and R1 Dashboard plus database
         env:
+          RECOVERY_PROBE: ${{ inputs.recovery_probe }}
           GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
           GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
           GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
@@ -27,11 +33,15 @@ jobs:
             if python -m rotation_radar.publication_audit; then
               exit 0
             fi
+            # Retry only when all checks succeeded but some publications are late.
+            python -c 'import json, sys; result = json.load(open("publication-audit.json")); states = {row["status"] for row in result["artifacts"].values()}; sys.exit(not ("stale" in states and states <= {"current", "stale"}))'
+            if [ "$RECOVERY_PROBE" = true ]; then
+              echo "::notice::Publication dates are stale; returning receipt to recovery guard."
+              exit 0
+            fi
             if [ "$attempt" -eq 6 ]; then
               exit 1
             fi
-            # Retry only when all checks succeeded but some publications are late.
-            python -c 'import json, sys; result = json.load(open("publication-audit.json")); states = {row["status"] for row in result["artifacts"].values()}; sys.exit(not ("stale" in states and states <= {"current", "stale"}))'
             sleep 60
           done
       - uses: actions/upload-artifact@v4
