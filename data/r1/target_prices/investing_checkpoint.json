@@ -55,22 +55,22 @@
       "error": "HTTPError:HTTP Error 403: "
     },
     "3035": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-18",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "2449": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-18",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "6223": {
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-18",
       "row_count": 0,
       "status": "SOURCE_GAP",
-      "error": "HTTPError:HTTP Error 429: "
+      "error": "HTTPError:HTTP Error 403: "
     },
     "6187": {
       "retrieved_at": "2026-11-27",
@@ -326,7 +326,7 @@
     }
   },
   "last_summary": {
-    "retrieved_at": "2026-12-13",
+    "retrieved_at": "2026-12-18",
     "requested_ticker_count": 54,
     "ready_ticker_count": 0,
     "reused_ready_ticker_count": 0,
@@ -335,12 +335,12 @@
     "total_evidence_row_count": 138,
     "attempted_ticker_count": 3,
     "circuit_breaker_tripped": true,
-    "next_index": 9,
+    "next_index": 12,
     "failures": {
-      "6488": "HTTPError:HTTP Error 403: ",
-      "3661": "HTTPError:HTTP Error 403: ",
-      "3443": "HTTPError:HTTP Error 403: "
+      "3035": "HTTPError:HTTP Error 403: ",
+      "2449": "HTTPError:HTTP Error 403: ",
+      "6223": "HTTPError:HTTP Error 403: "
     }
   },
-  "next_index": 9
+  "next_index": 12
 }
