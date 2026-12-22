@@ -1,7 +1,7 @@
 {
   "model": "R1",
   "layer": "bounded_deliberation_v0.1",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "status": "READY",
   "rows": [
     {
@@ -9,12 +9,14 @@
       "company": "台積電",
       "is_held": true,
       "is_target": false,
-      "score": 60.338564,
+      "score": 60.060786,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -23,8 +25,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -34,12 +39,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -47,12 +54,14 @@
       "company": "國巨",
       "is_held": true,
       "is_target": false,
-      "score": 55.249448,
+      "score": 56.14451,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -61,8 +70,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -72,12 +83,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -85,12 +98,14 @@
       "company": "華邦電",
       "is_held": true,
       "is_target": false,
-      "score": 76.190894,
+      "score": 75.326697,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -99,8 +114,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -110,12 +127,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -123,12 +142,14 @@
       "company": "技嘉",
       "is_held": true,
       "is_target": false,
-      "score": 71.047965,
+      "score": 68.794879,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -137,8 +158,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -148,12 +171,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.xxquant.com/en/institution/institutional-research/63fc05022b4f6cf9d73e160779b31d86"
       ]
@@ -163,12 +188,14 @@
       "company": "聯發科",
       "is_held": true,
       "is_target": true,
-      "score": 36.105861,
+      "score": 36.661417,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -177,8 +204,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -188,12 +218,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/08/mediatek-s-ai-asics-growth-to-offset-smartphone-weakness"
       ]
@@ -203,12 +235,14 @@
       "company": "欣興",
       "is_held": true,
       "is_target": true,
-      "score": 55.919927,
+      "score": 57.740914,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -217,8 +251,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -228,12 +265,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -241,12 +280,14 @@
       "company": "環球晶",
       "is_held": true,
       "is_target": false,
-      "score": 46.386282,
+      "score": 45.182578,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -255,8 +296,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -266,12 +309,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.tomshardware.com/tech-industry/semiconductors/micron-takes-a-500-million-position-in-americas-only-300mm-wafer-plant"
       ]
@@ -281,12 +326,14 @@
       "company": "世芯-KY",
       "is_held": false,
       "is_target": false,
-      "score": 71.878835,
+      "score": 72.681304,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -295,8 +342,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -306,12 +356,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -319,12 +371,14 @@
       "company": "創意",
       "is_held": false,
       "is_target": false,
-      "score": 51.096399,
+      "score": 50.88035,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -333,8 +387,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -344,12 +400,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8b9ae6d7-7f01-46fa-ab35-d29897a392e4&c=MB00"
       ]
@@ -359,12 +417,14 @@
       "company": "智原",
       "is_held": false,
       "is_target": false,
-      "score": 46.316045,
+      "score": 48.846909,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -373,8 +433,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -384,12 +446,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=691d75a0-20c1-4648-8948-42eff848d38f"
       ]
@@ -399,12 +463,14 @@
       "company": "京元電子",
       "is_held": false,
       "is_target": false,
-      "score": 44.727939,
+      "score": 47.690902,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -413,8 +479,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -424,12 +493,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -437,12 +508,14 @@
       "company": "旺矽",
       "is_held": false,
       "is_target": false,
-      "score": 51.135149,
+      "score": 51.721569,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -451,8 +524,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -462,12 +537,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -475,12 +552,14 @@
       "company": "萬潤",
       "is_held": false,
       "is_target": false,
-      "score": 54.701702,
+      "score": 55.93627,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -489,8 +568,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -500,12 +582,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -513,12 +597,14 @@
       "company": "辛耘",
       "is_held": false,
       "is_target": false,
-      "score": 45.770157,
+      "score": 46.665219,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -527,8 +613,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -538,12 +626,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -551,12 +641,14 @@
       "company": "南亞科",
       "is_held": true,
       "is_target": true,
-      "score": 71.865845,
+      "score": 72.020167,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -565,8 +657,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -576,12 +670,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -589,12 +685,14 @@
       "company": "聯亞",
       "is_held": true,
       "is_target": true,
-      "score": 67.102407,
+      "score": 68.090061,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -603,8 +701,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -614,12 +714,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -627,12 +729,14 @@
       "company": "聯電",
       "is_held": true,
       "is_target": false,
-      "score": 40.711943,
+      "score": 38.674906,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -641,8 +745,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -652,12 +758,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.umc.com/zh-TW/News/press_release/Content/technology_related/20260714"
       ]
@@ -671,8 +779,10 @@
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -681,8 +791,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -692,12 +804,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -709,8 +823,10 @@
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -719,8 +835,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -730,12 +848,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -743,12 +863,14 @@
       "company": "旺宏",
       "is_held": false,
       "is_target": false,
-      "score": 68.628002,
+      "score": 67.578619,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -757,8 +879,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -768,12 +893,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -781,7 +908,7 @@
       "company": "群聯",
       "is_held": false,
       "is_target": false,
-      "score": 70.007695,
+      "score": 71.303991,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -819,7 +946,7 @@
       "company": "威剛",
       "is_held": false,
       "is_target": false,
-      "score": 62.510707,
+      "score": 60.442806,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -857,12 +984,14 @@
       "company": "台光電",
       "is_held": false,
       "is_target": false,
-      "score": 50.294183,
+      "score": 50.911467,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -871,8 +1000,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -882,12 +1014,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -895,12 +1029,14 @@
       "company": "台燿",
       "is_held": false,
       "is_target": false,
-      "score": 58.094347,
+      "score": 59.452371,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -909,8 +1045,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -920,12 +1058,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -933,12 +1073,14 @@
       "company": "景碩",
       "is_held": false,
       "is_target": false,
-      "score": 61.354212,
+      "score": 63.206064,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -947,8 +1089,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -958,12 +1103,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -971,12 +1118,14 @@
       "company": "金像電",
       "is_held": false,
       "is_target": false,
-      "score": 57.298583,
+      "score": 56.588706,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -985,8 +1134,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -996,12 +1147,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1009,12 +1162,14 @@
       "company": "智邦",
       "is_held": false,
       "is_target": false,
-      "score": 57.832886,
+      "score": 56.999553,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1023,8 +1178,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1034,12 +1192,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1047,12 +1207,14 @@
       "company": "上詮",
       "is_held": false,
       "is_target": false,
-      "score": 51.711217,
+      "score": 51.279119,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1065,7 +1227,10 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1076,6 +1241,7 @@
         }
       ],
       "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化",
         "官方負面與正向催化並存，須等待後續營收或財報確認"
       ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
@@ -1093,7 +1259,7 @@
       "company": "華星光",
       "is_held": false,
       "is_target": false,
-      "score": 49.551993,
+      "score": 54.08903,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1133,12 +1299,14 @@
       "company": "光聖",
       "is_held": false,
       "is_target": false,
-      "score": 64.791218,
+      "score": 64.760354,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1147,8 +1315,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1158,12 +1328,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1171,12 +1343,14 @@
       "company": "波若威",
       "is_held": false,
       "is_target": false,
-      "score": 42.671975,
+      "score": 47.394197,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1188,7 +1362,9 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1198,7 +1374,9 @@
           ]
         }
       ],
-      "contradictions": [],
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
       "confidence": "MEDIUM",
       "rationale": "已有官方負面，但缺第二項獨立確認，不因單一證據賣出",
@@ -1213,12 +1391,14 @@
       "company": "光寶科",
       "is_held": false,
       "is_target": false,
-      "score": 44.676349,
+      "score": 44.522028,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1227,8 +1407,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1238,12 +1421,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.liteon.com/zh-cn/news/press-center/content/liteon-ocp-2026"
       ]
@@ -1253,7 +1438,7 @@
       "company": "康舒",
       "is_held": false,
       "is_target": false,
-      "score": 46.037384,
+      "score": 47.506278,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1291,7 +1476,7 @@
       "company": "群電",
       "is_held": false,
       "is_target": false,
-      "score": 45.823122,
+      "score": 45.113245,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1335,12 +1520,14 @@
       "company": "AES-KY",
       "is_held": false,
       "is_target": false,
-      "score": 68.500069,
+      "score": 66.030934,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1349,8 +1536,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1360,12 +1549,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1373,12 +1564,14 @@
       "company": "華新科",
       "is_held": false,
       "is_target": false,
-      "score": 62.044645,
+      "score": 60.67466,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1387,8 +1580,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1398,12 +1593,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1411,7 +1608,7 @@
       "company": "臺慶科",
       "is_held": false,
       "is_target": false,
-      "score": 51.854452,
+      "score": 53.366798,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1449,12 +1646,14 @@
       "company": "健策",
       "is_held": false,
       "is_target": false,
-      "score": 55.736408,
+      "score": 51.137643,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1463,8 +1662,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1474,12 +1676,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": [
         "https://www.jentech.com.tw/zh/vapor-chamber-lid-2"
       ]
@@ -1489,12 +1693,14 @@
       "company": "奇鋐",
       "is_held": false,
       "is_target": false,
-      "score": 50.825959,
+      "score": 49.282749,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1503,8 +1709,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1514,12 +1722,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1527,12 +1737,14 @@
       "company": "雙鴻",
       "is_held": false,
       "is_target": false,
-      "score": 55.523988,
+      "score": 53.764729,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1541,8 +1753,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1552,12 +1767,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1565,12 +1782,14 @@
       "company": "尼得科超眾",
       "is_held": false,
       "is_target": false,
-      "score": 58.373739,
+      "score": 58.777864,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1582,7 +1801,9 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1592,7 +1813,9 @@
           ]
         }
       ],
-      "contradictions": [],
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
       "confidence": "MEDIUM",
       "rationale": "已有官方負面，但缺第二項獨立確認，不因單一證據賣出",
@@ -1607,12 +1830,14 @@
       "company": "泰碩",
       "is_held": false,
       "is_target": false,
-      "score": 43.830515,
+      "score": 43.133169,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1624,7 +1849,9 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1635,6 +1862,7 @@
         }
       ],
       "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化",
         "官方負面與正向催化並存，須等待後續營收或財報確認"
       ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
@@ -1652,7 +1880,7 @@
       "company": "廣達",
       "is_held": false,
       "is_target": false,
-      "score": 60.904003,
+      "score": 60.657089,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1690,12 +1918,14 @@
       "company": "緯創",
       "is_held": false,
       "is_target": false,
-      "score": 60.0947,
+      "score": 64.384823,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1704,8 +1934,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1715,12 +1947,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1728,12 +1962,14 @@
       "company": "緯穎",
       "is_held": false,
       "is_target": false,
-      "score": 62.996092,
+      "score": 57.039302,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1745,7 +1981,9 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1755,7 +1993,9 @@
           ]
         }
       ],
-      "contradictions": [],
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
       "confidence": "MEDIUM",
       "rationale": "已有官方負面，但缺第二項獨立確認，不因單一證據賣出",
@@ -1770,12 +2010,14 @@
       "company": "鴻海",
       "is_held": false,
       "is_target": false,
-      "score": 53.397379,
+      "score": 55.557873,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1784,8 +2026,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1795,12 +2040,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1808,12 +2055,14 @@
       "company": "英業達",
       "is_held": false,
       "is_target": false,
-      "score": 64.528241,
+      "score": 64.898612,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1825,7 +2074,9 @@
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
           "support": "WEAK",
-          "evidence": []
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1835,7 +2086,9 @@
           ]
         }
       ],
-      "contradictions": [],
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
       "conclusion": "HOLD_PENDING_CONFIRMATION",
       "confidence": "MEDIUM",
       "rationale": "已有官方負面，但缺第二項獨立確認，不因單一證據賣出",
@@ -1850,12 +2103,14 @@
       "company": "日月光投控",
       "is_held": false,
       "is_target": false,
-      "score": 47.081219,
+      "score": 46.525664,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1864,8 +2119,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1875,12 +2133,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1888,12 +2148,14 @@
       "company": "台達電",
       "is_held": false,
       "is_target": true,
-      "score": 52.686371,
+      "score": 52.285136,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1902,8 +2164,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1913,12 +2178,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -1926,7 +2193,7 @@
       "company": "瑞昱",
       "is_held": false,
       "is_target": false,
-      "score": 47.246814,
+      "score": 45.240642,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
@@ -1964,12 +2231,14 @@
       "company": "台勝科",
       "is_held": false,
       "is_target": false,
-      "score": 50.231033,
+      "score": 45.088546,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -1978,8 +2247,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -1989,12 +2260,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -2002,12 +2275,14 @@
       "company": "合晶",
       "is_held": false,
       "is_target": false,
-      "score": 46.557596,
+      "score": 46.186954,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -2016,8 +2291,11 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "市場急跌",
+            "月營收加速"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -2027,12 +2305,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
-      "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "WATCH_POTENTIAL_DISLOCATION",
+      "confidence": "MEDIUM",
+      "rationale": "價格隨市場下跌但月營收加速，可列錯殺候選；尚未形成買進指令",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -2040,12 +2320,14 @@
       "company": "中砂",
       "is_held": false,
       "is_target": false,
-      "score": 42.720593,
+      "score": 45.220593,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -2054,8 +2336,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -2065,12 +2349,14 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     },
     {
@@ -2078,12 +2364,14 @@
       "company": "弘塑",
       "is_held": false,
       "is_target": false,
-      "score": 56.667156,
+      "score": 58.364687,
       "hypotheses": [
         {
           "id": "SYSTEMIC_SELLING",
-          "support": "WEAK",
-          "evidence": []
+          "support": "STRONG",
+          "evidence": [
+            "候選池與加權指數同步急跌"
+          ]
         },
         {
           "id": "COMPANY_THESIS_DAMAGE",
@@ -2092,8 +2380,10 @@
         },
         {
           "id": "PRICE_FUNDAMENTAL_DISLOCATION",
-          "support": "WEAK",
-          "evidence": []
+          "support": "MEDIUM",
+          "evidence": [
+            "市場急跌但基本面尚未確認"
+          ]
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
@@ -2103,17 +2393,21 @@
           ]
         }
       ],
-      "contradictions": [],
-      "conclusion": "KEEP_EXISTING_PLAN",
+      "contradictions": [
+        "全市場急跌使個股價格訊號無法單獨證明公司惡化"
+      ],
+      "conclusion": "HOLD_NO_COMPANY_CONCLUSION",
       "confidence": "LOW",
-      "rationale": "沒有足夠新證據推翻原計畫",
+      "rationale": "較像系統性賣壓，且基本面未形成正向或負向確認",
       "previous_conclusion": "KEEP_EXISTING_PLAN",
-      "judgement_changed": false,
+      "judgement_changed": true,
       "evidence_urls": []
     }
   ],
   "conclusion_counts": {
-    "KEEP_EXISTING_PLAN": 47,
+    "WATCH_POTENTIAL_DISLOCATION": 17,
+    "HOLD_NO_COMPANY_CONCLUSION": 23,
+    "KEEP_EXISTING_PLAN": 7,
     "HOLD_PENDING_CONFIRMATION": 7
   },
   "reasoning_contract": [

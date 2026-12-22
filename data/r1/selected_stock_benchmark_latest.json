@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "status": "READY",
   "baseline_date": "2026-10-28",
   "baseline_actual_value": 7591384.0,
@@ -7,13 +7,13 @@
     "2330",
     "00631L"
   ],
-  "actual_value": 4762461.0,
-  "benchmark_value": 4896936.696312364,
-  "benchmark_close": 23.79,
+  "actual_value": 4768315.5,
+  "benchmark_value": 4973097.544468546,
+  "benchmark_close": 24.16,
   "benchmark_units": 205840.1301518438,
-  "difference_actual_minus_benchmark": -134475.6963123642,
-  "actual_return_pct": -0.3726491770143626,
-  "benchmark_return_pct": -0.35493492407809113,
+  "difference_actual_minus_benchmark": -204782.0444685463,
+  "actual_return_pct": -0.3718779737660485,
+  "benchmark_return_pct": -0.34490238611713675,
   "position_count": 9,
   "applied_flows": [],
   "source_note": "實際持股動態更新；排除台積電與0050正二；同額0050正二允許零股小數"
