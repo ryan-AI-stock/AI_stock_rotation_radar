@@ -1,7 +1,7 @@
 {
   "model": "R1",
   "layer": "context_event_v0.1",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "status": "READY",
   "rows": [
     {
@@ -163,16 +163,12 @@
       "broad_selloff": true,
       "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
-      "positive_event_count": 1,
+      "positive_event_count": 0,
       "negative_event_count": 0,
-      "positive_source_families": [
-        "moneydj_industry"
-      ],
+      "positive_source_families": [],
       "negative_source_families": [],
       "official_negative_event_types": [],
-      "evidence_urls": [
-        "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=691d75a0-20c1-4648-8948-42eff848d38f"
-      ]
+      "evidence_urls": []
     },
     {
       "ticker": "2449",
@@ -331,10 +327,10 @@
     {
       "ticker": "8299",
       "company": "群聯",
-      "context_state": "NO_CONTEXT_CHANGE",
-      "advisory_posture": "KEEP_EXISTING_PLAN",
+      "context_state": "MARKET_WIDE_SELLOFF",
+      "advisory_posture": "PULLBACK_WATCH_NO_AUTO_BUY",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -346,10 +342,10 @@
     {
       "ticker": "3260",
       "company": "威剛",
-      "context_state": "NO_CONTEXT_CHANGE",
-      "advisory_posture": "KEEP_EXISTING_PLAN",
+      "context_state": "MARKET_WIDE_SELLOFF",
+      "advisory_posture": "PULLBACK_WATCH_NO_AUTO_BUY",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -459,10 +455,10 @@
     {
       "ticker": "4979",
       "company": "華星光",
-      "context_state": "NO_CONTEXT_CHANGE",
-      "advisory_posture": "KEEP_EXISTING_PLAN",
+      "context_state": "MARKET_WIDE_SELLOFF",
+      "advisory_posture": "PULLBACK_WATCH_NO_AUTO_BUY",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 1,
       "negative_event_count": 0,
@@ -531,10 +527,10 @@
     {
       "ticker": "6282",
       "company": "康舒",
-      "context_state": "NO_CONTEXT_CHANGE",
-      "advisory_posture": "KEEP_EXISTING_PLAN",
+      "context_state": "MARKET_WIDE_SELLOFF",
+      "advisory_posture": "PULLBACK_WATCH_NO_AUTO_BUY",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -549,7 +545,7 @@
       "context_state": "FUNDAMENTAL_RISK_REVIEW",
       "advisory_posture": "HOLD_OR_REDUCE_REVIEW",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
@@ -597,10 +593,10 @@
     {
       "ticker": "3357",
       "company": "臺慶科",
-      "context_state": "NO_CONTEXT_CHANGE",
-      "advisory_posture": "KEEP_EXISTING_PLAN",
+      "context_state": "MARKET_WIDE_SELLOFF",
+      "advisory_posture": "PULLBACK_WATCH_NO_AUTO_BUY",
       "broad_selloff": true,
-      "price_weak": false,
+      "price_weak": true,
       "monthly_revenue_state": "NOT_ACCELERATING",
       "positive_event_count": 0,
       "negative_event_count": 0,
