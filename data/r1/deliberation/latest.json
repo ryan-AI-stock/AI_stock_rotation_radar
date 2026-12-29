@@ -1,7 +1,7 @@
 {
   "model": "R1",
   "layer": "bounded_deliberation_v0.1",
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "status": "READY",
   "rows": [
     {
@@ -38,8 +38,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -76,8 +76,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -114,8 +114,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -142,9 +142,9 @@
         },
         {
           "id": "POSITIVE_CATALYST_CONFIRMED",
-          "support": "MEDIUM",
+          "support": "WEAK",
           "evidence": [
-            "正向事件1項"
+            "正向事件0項"
           ]
         }
       ],
@@ -152,11 +152,9 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
-      "evidence_urls": [
-        "https://www.xxquant.com/en/institution/institutional-research/63fc05022b4f6cf9d73e160779b31d86"
-      ]
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
+      "evidence_urls": []
     },
     {
       "ticker": "2454",
@@ -192,8 +190,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/08/mediatek-s-ai-asics-growth-to-offset-smartphone-weakness"
       ]
@@ -232,8 +230,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -270,8 +268,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.tomshardware.com/tech-industry/semiconductors/micron-takes-a-500-million-position-in-americas-only-300mm-wafer-plant"
       ]
@@ -310,8 +308,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -348,8 +346,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8b9ae6d7-7f01-46fa-ab35-d29897a392e4&c=MB00"
       ]
@@ -388,8 +386,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -426,8 +424,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -464,8 +462,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -502,8 +500,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -540,8 +538,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -578,8 +576,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -616,8 +614,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -654,8 +652,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.umc.com/zh-TW/News/press_release/Content/technology_related/20260714"
       ]
@@ -694,8 +692,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -732,8 +730,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -770,8 +768,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -808,8 +806,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -846,8 +844,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -884,8 +882,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -922,8 +920,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -960,8 +958,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -998,8 +996,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1036,8 +1034,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1120,8 +1118,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=24de7354-e77c-445f-a299-0e12c3a0792f"
       ]
@@ -1160,8 +1158,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1240,8 +1238,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.liteon.com/zh-cn/news/press-center/content/liteon-ocp-2026"
       ]
@@ -1280,8 +1278,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1362,8 +1360,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1400,8 +1398,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1438,8 +1436,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1476,8 +1474,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": [
         "https://www.jentech.com.tw/zh/vapor-chamber-lid-2"
       ]
@@ -1516,8 +1514,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1554,8 +1552,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1717,8 +1715,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1797,8 +1795,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1877,8 +1875,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1915,8 +1913,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -1991,8 +1989,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -2029,8 +2027,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "WATCH_POTENTIAL_DISLOCATION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -2067,8 +2065,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     },
     {
@@ -2105,8 +2103,8 @@
       "conclusion": "KEEP_EXISTING_PLAN",
       "confidence": "LOW",
       "rationale": "沒有足夠新證據推翻原計畫",
-      "previous_conclusion": "HOLD_NO_COMPANY_CONCLUSION",
-      "judgement_changed": true,
+      "previous_conclusion": "KEEP_EXISTING_PLAN",
+      "judgement_changed": false,
       "evidence_urls": []
     }
   ],

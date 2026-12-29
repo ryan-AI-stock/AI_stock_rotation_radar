@@ -1,19 +1,19 @@
 {
   "model": "R1",
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-29",
   "fiscal_year": 2027,
   "requested_ticker_count": 54,
   "score_required_ticker_count": 52,
   "discovery_ticker_count": 2,
   "consensus_ready_count": 45,
-  "eps_revision_ready_count": 0,
+  "eps_revision_ready_count": 13,
   "eps_revision_progress": {
     "first_observation_date": "2026-10-02",
     "observed_ticker_count": 47,
     "ready_counts": {
       "1w": 47,
       "4w": 47,
-      "12w": 0
+      "12w": 13
     },
     "earliest_calendar_eligibility": {
       "1w": "2026-10-09",
@@ -27,7 +27,7 @@
   "bottleneck_ready_count": 52,
   "price_chip_ready_count": 52,
   "current_chip_ready_count": 52,
-  "component_score_ready_count": 0,
+  "component_score_ready_count": 13,
   "reference_score_ready_count": 52,
   "trade_ready_count": 0,
   "action_policy_approved": false,
@@ -50,7 +50,7 @@
       "ticker": "2330",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -59,16 +59,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -76,7 +75,7 @@
       "ticker": "2327",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -85,16 +84,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -102,7 +100,7 @@
       "ticker": "2344",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -111,16 +109,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -128,7 +125,7 @@
       "ticker": "2376",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -137,16 +134,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -154,7 +150,7 @@
       "ticker": "2454",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -163,16 +159,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -180,7 +175,7 @@
       "ticker": "3037",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -189,16 +184,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -206,7 +200,7 @@
       "ticker": "6488",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -215,16 +209,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -241,9 +234,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -267,9 +260,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -293,9 +286,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -319,9 +312,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -345,9 +338,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -371,9 +364,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -397,9 +390,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -414,7 +407,7 @@
       "ticker": "2408",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -423,16 +416,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -440,7 +432,7 @@
       "ticker": "3081",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -449,16 +441,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -466,7 +457,7 @@
       "ticker": "2303",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -475,16 +466,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -501,9 +491,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -526,9 +516,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -551,9 +541,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -577,9 +567,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -603,9 +593,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -629,9 +619,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -655,9 +645,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -681,9 +671,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -707,9 +697,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -733,9 +723,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -759,9 +749,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -785,9 +775,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -811,9 +801,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -837,9 +827,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -863,9 +853,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -889,9 +879,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -916,9 +906,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -942,9 +932,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -968,9 +958,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -995,9 +985,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1022,9 +1012,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1048,9 +1038,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1074,9 +1064,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1100,9 +1090,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 69,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 70,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1127,9 +1117,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1154,9 +1144,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1180,9 +1170,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1206,9 +1196,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1232,9 +1222,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1258,9 +1248,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1275,7 +1265,7 @@
       "ticker": "3711",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -1284,16 +1274,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -1301,7 +1290,7 @@
       "ticker": "2308",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -1310,16 +1299,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -1327,7 +1315,7 @@
       "ticker": "2379",
       "score_required": true,
       "consensus_ready": true,
-      "eps_revision_ready": false,
+      "eps_revision_ready": true,
       "catalyst_ready": true,
       "catalyst_score_ready": true,
       "bottleneck_ready": true,
@@ -1336,16 +1324,15 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
-      "component_score_ready": false,
+      "component_score_ready": true,
       "reference_score_ready": true,
       "trade_ready": false,
       "blocked_reasons": [
-        "EPS_REVISION_HISTORY_NOT_READY",
         "ACTION_POLICY_NOT_APPROVED"
       ]
     },
@@ -1362,9 +1349,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1389,9 +1376,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1416,9 +1403,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 70,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 71,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
@@ -1442,9 +1429,9 @@
       "market_analytics_ready": true,
       "current_chip_ready": true,
       "price_chip_coverage": {
-        "price_days": 72,
-        "institutional_days": 72,
-        "margin_short_days": 64,
+        "price_days": 73,
+        "institutional_days": 73,
+        "margin_short_days": 65,
         "ready": true
       },
       "component_score_ready": false,
