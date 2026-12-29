@@ -17,7 +17,7 @@
   },
   "execution_ticker": "00631L",
   "formal_model_changed": true,
-  "last_completed_report_date": "2026-12-24",
+  "last_completed_report_date": "2026-12-28",
   "last_completed_signal": "none",
   "mode_id": "0050_MA4_SLOPE7_ENTRY_MA10_SLOPE20_EXIT_CD7",
   "observed_emergency_closed_dates": [
@@ -25,7 +25,8 @@
     "2026-09-28",
     "2026-10-09",
     "2026-10-23",
-    "2026-10-26"
+    "2026-10-26",
+    "2026-12-25"
   ],
   "pending_signal": null,
   "report_changed": true,
@@ -33,5 +34,5 @@
   "signal_carry_forward_used": false,
   "signal_ticker": "0050",
   "trade_decision_changed": true,
-  "updated_at": "2026-12-28T14:50:44+08:00"
+  "updated_at": "2026-12-29T09:06:07+08:00"
 }
