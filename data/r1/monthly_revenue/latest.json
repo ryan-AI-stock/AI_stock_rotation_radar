@@ -1,6 +1,6 @@
 {
   "model": "R1",
-  "date": "2026-12-18",
+  "date": "2026-12-31",
   "periods": [
     "2026-09",
     "2026-10",
@@ -2794,7 +2794,7 @@
       "market": "TWSE",
       "company_type": 0,
       "status": "OK",
-      "row_count": 998,
+      "row_count": 996,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html"
     },
     {
@@ -2802,7 +2802,7 @@
       "market": "TWSE",
       "company_type": 1,
       "status": "OK",
-      "row_count": 92,
+      "row_count": 93,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_1.html"
     },
     {
@@ -2810,7 +2810,7 @@
       "market": "TPEx",
       "company_type": 0,
       "status": "OK",
-      "row_count": 867,
+      "row_count": 870,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_9_0.html"
     },
     {
@@ -2826,7 +2826,7 @@
       "market": "TWSE",
       "company_type": 0,
       "status": "OK",
-      "row_count": 997,
+      "row_count": 995,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html"
     },
     {
@@ -2834,7 +2834,7 @@
       "market": "TWSE",
       "company_type": 1,
       "status": "OK",
-      "row_count": 91,
+      "row_count": 92,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html"
     },
     {
@@ -2842,7 +2842,7 @@
       "market": "TPEx",
       "company_type": 0,
       "status": "OK",
-      "row_count": 867,
+      "row_count": 870,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html"
     },
     {
@@ -2858,7 +2858,7 @@
       "market": "TWSE",
       "company_type": 0,
       "status": "OK",
-      "row_count": 999,
+      "row_count": 997,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html"
     },
     {
@@ -2866,7 +2866,7 @@
       "market": "TWSE",
       "company_type": 1,
       "status": "OK",
-      "row_count": 91,
+      "row_count": 92,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html"
     },
     {
@@ -2874,7 +2874,7 @@
       "market": "TPEx",
       "company_type": 0,
       "status": "OK",
-      "row_count": 865,
+      "row_count": 868,
       "source_url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html"
     },
     {
@@ -2887,7 +2887,7 @@
     }
   ],
   "future_data_violation_count": 0,
-  "generated_at": "2026-12-18T16:53:04.626260+00:00",
+  "generated_at": "2026-12-31T18:46:20.465870+00:00",
   "formal_model_changed": false,
   "trade_decision_changed": false,
   "active_in_trade_decision": false,
