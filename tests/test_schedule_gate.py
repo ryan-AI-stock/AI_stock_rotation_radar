@@ -21,6 +21,18 @@ from rotation_radar.schedule_gate import (
 
 
 class ScheduleGateTests(unittest.TestCase):
+    def test_rollover_preserves_previous_december_holiday(self):
+        upcoming = _response('[{"Date":"1160101","Name":"元旦"}]')
+        previous = _response('{"data":[["2026-12-25","行憲紀念日"],["2026-12-31","最後交易日"]]}')
+        with patch("rotation_radar.schedule_gate.datetime") as clock, patch(
+            "rotation_radar.schedule_gate.urlopen", side_effect=[upcoming, previous]
+        ):
+            clock.now.return_value = datetime(2027, 1, 2)
+            opens, closed = fetch_twse_calendar()
+        self.assertIn(date(2026, 12, 25), closed)
+        self.assertIn(date(2027, 1, 1), closed)
+        self.assertIn(date(2026, 12, 31), opens)
+
     def test_session_is_open_when_one_official_market_has_rows_and_other_is_unreachable(self) -> None:
         twse = _response('{"tables":[{"data":[["2330"]]}]}')
         with patch("rotation_radar.schedule_gate.urlopen", side_effect=[twse, URLError("down")]):

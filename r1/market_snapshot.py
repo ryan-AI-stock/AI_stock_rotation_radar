@@ -8,6 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from r1.config import R1Config
+from rotation_radar.daily_risk_features import fetch_price
 from r1.theme_policy import load_themes
 from rotation_radar.base_cycle_daily_report import ReportDataNotReady, load_official_prices_and_turnover
 from rotation_radar.v4d_top1_signal import ADJUSTED_WARMUP, LIQUIDITY_WARMUP, extend_adjusted_with_official_raw
@@ -68,6 +69,18 @@ def build_market_snapshot(
     official["ticker"] = official.ticker.astype(str).str.zfill(4)
     official["date"] = pd.to_datetime(official.date)
     official = official[official.ticker.isin(universe) & official.date.le(target_day)].copy()
+
+    # Both exchange caches can exist while individual securities are absent.
+    missing = universe - set(official.loc[official.date.eq(target_day), "ticker"])
+    if missing and not offline:
+        recovered, manifest = fetch_price(target_day.date(), missing)
+        if recovered:
+            fresh = pd.DataFrame(recovered)
+            fresh["date"] = pd.to_datetime(fresh.date)
+            fresh = fresh[fresh.date.eq(target_day) & fresh.ticker.isin(missing)]
+            official = pd.concat([official, fresh], ignore_index=True)
+            recent_turnover = pd.concat([recent_turnover, fresh], ignore_index=True)
+        print(json.dumps({"requested_missing": sorted(missing), "sources": manifest}))
 
     adjusted_seed = pd.read_csv(ADJUSTED_WARMUP, dtype={"ticker": str}).rename(
         columns={"adjusted_close": "adjusted_analysis_close"}

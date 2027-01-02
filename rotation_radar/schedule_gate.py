@@ -134,6 +134,26 @@ def fetch_twse_calendar() -> tuple[set[date], set[date] | None]:
     if not closed_dates:
         print("Warning: TWSE holiday schedule returned no closed dates; skipping scheduled report.")
         return set(), None
+    # OpenAPI may roll over before the last trading week of December.
+    today = datetime.now(TAIPEI_TZ).date()
+    for year in {today.year, (today - timedelta(days=21)).year}:
+        if any(day.year == year for day in closed_dates):
+            continue
+        url = f"https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date={year}0101"
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "AI-stock-rotation-radar/1.0"}), timeout=30) as response:
+                rows = json.load(response)["data"]
+            for row in rows:
+                day = date.fromisoformat(row[0])
+                if day.year == year:
+                    if "開始交易" in row[1] or "最後交易" in row[1]:
+                        open_dates.add(day)
+                    else:
+                        closed_dates.add(day)
+        except (OSError, ValueError, TypeError, KeyError, IndexError):
+            return set(), None
+        if not any(day.year == year for day in closed_dates):
+            return set(), None
     return open_dates, closed_dates
 
 
