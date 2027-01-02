@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from rotation_radar.base_cycle_daily_report import load_official_prices_and_turnover
+from rotation_radar.base_cycle_daily_report import ReportDataNotReady, load_official_prices_and_turnover
 from rotation_radar.daily_risk_features import fetch_price
 
 
@@ -52,11 +52,16 @@ def main() -> None:
     parser.add_argument("--date", required=True)
     parser.add_argument("--output", default="data/r1/benchmark_market_latest.json")
     args = parser.parse_args()
-    payload = build_snapshot(date=args.date)
+    try:
+        payload = build_snapshot(date=args.date)
+    except ReportDataNotReady as exc:
+        print(f"Official benchmark data not ready for {args.date}: {exc}", flush=True)
+        raise SystemExit(75) from exc
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if payload["actual_ticker_count"] != payload["requested_ticker_count"]:
+        print(json.dumps({"date": args.date, "gaps": payload["gaps"]}), flush=True)
         raise SystemExit(75)
     print(output)
 

@@ -9,7 +9,7 @@ import pandas as pd
 
 from r1.config import R1Config
 from r1.theme_policy import load_themes
-from rotation_radar.base_cycle_daily_report import load_official_prices_and_turnover
+from rotation_radar.base_cycle_daily_report import ReportDataNotReady, load_official_prices_and_turnover
 from rotation_radar.v4d_top1_signal import ADJUSTED_WARMUP, LIQUIDITY_WARMUP, extend_adjusted_with_official_raw
 
 
@@ -228,12 +228,17 @@ def main() -> None:
         output=args.output, target=args.date, config_path=args.config, theme_path=args.themes,
     ) if args.reuse_exact_complete else None
     if payload is None:
-        payload = build_market_snapshot(
-            target=args.date, config_path=args.config, source_repo=args.source_repo,
-            source_cache=args.source_cache, output=args.output, offline=args.offline,
-            theme_path=args.themes,
-        )
+        try:
+            payload = build_market_snapshot(
+                target=args.date, config_path=args.config, source_repo=args.source_repo,
+                source_cache=args.source_cache, output=args.output, offline=args.offline,
+                theme_path=args.themes,
+            )
+        except ReportDataNotReady as exc:
+            print(f"Official market data not ready for {args.date}: {exc}", flush=True)
+            raise SystemExit(75) from exc
     if payload["actual_ticker_count"] != payload["requested_ticker_count"]:
+        print(json.dumps({"date": args.date, "gaps": payload.get("gaps", [])}), flush=True)
         raise SystemExit(75)
     print(json.dumps({"date": payload["date"], "ticker_count": payload["actual_ticker_count"]}))
 

@@ -52,16 +52,17 @@ jobs:
           restore-keys: |
             r1-source-${{ github.ref_name }}-
             c6-source-${{ github.ref_name }}-
-      - name: Materialize week-final sources and append snapshot
+      - name: Check official R1 market data
+        id: official
         if: steps.gate.outputs.should_run == 'true'
+        env:
+          TARGET_DATE: ${{ steps.gate.outputs.target_date }}
+          PROFILE: weekly
+        run: python -m r1.official_readiness
+
+      - name: Materialize week-final sources and append snapshot
+        if: steps.gate.outputs.should_run == 'true' && steps.official.outputs.ready == 'true'
         run: |
-          for attempt in 1 2 3; do
-            if python -m r1.market_snapshot --date "${{ steps.gate.outputs.target_date }}" --output data/r1/daily_market_latest.json --reuse-exact-complete; then
-              break
-            fi
-            if [ "$attempt" -eq 3 ]; then exit 75; fi
-            sleep 20
-          done
           python -m r1.daily_sources --start "${{ steps.gate.outputs.target_date }}" --end "${{ steps.gate.outputs.target_date }}" --retry-incomplete
           python -m r1.toalpha_consensus
           python -m r1.yahoo_consensus
@@ -98,10 +99,10 @@ jobs:
           python -m r1.selected_stock_benchmark --date "${{ steps.gate.outputs.target_date }}"
           python -m r1.dashboard_payload --market data/r1/daily_market_latest.json --output data/r1/dashboard_payload.json
       - name: Validate R1
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.should_run == 'true' && steps.official.outputs.ready == 'true'
         run: python -m unittest discover -s tests -p 'test_r1*.py' -v
       - name: Publish and read back R1 Dashboard
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.should_run == 'true' && steps.official.outputs.ready == 'true'
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
           GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
@@ -112,7 +113,7 @@ jobs:
             --spreadsheet-id 1j-Uh_hR3VgIqW-0ZdXuPPTrXN7arxAc_BxyA_h5U95M \
             --payload data/r1/dashboard_payload.json
       - name: Commit append-only weekly snapshot
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.should_run == 'true' && steps.official.outputs.ready == 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
